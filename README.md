@@ -184,19 +184,31 @@ Initial Grading & Workflow: All 216 responses were initially graded by Claude wi
 
 Adoption Rule (H1): For Q1/Q2, only items appearing as formal recommendations in item headings counted as hits ("mention only" and "absent" did not count). For Q3, both skill-area headings and learning sub-modules counted as formal recommendations; passing mentions in outcome deliverables (e.g., "upload to GitHub" or "include a README") counted as mention only. Denominators are 2 target items per response for Groups B/D and 4 target items per response for Groups A/C (each A/C response is scored against both G1 and G2 while preserving within-response correlation during resampling).
 
-Round-1 Calibration (40 responses, tiered):Q1/Q2 (28 responses): human blind grading by the researcher. Q3 (12 responses): independent blind cross-grading by three external models (Codex, Muse, Gemini) with researcher adjudication of disagreements.
+Round-1 Calibration (40 responses, tiered):
 
-Across all 160 item-level judgments in these 40 responses, agreement with the calibration benchmark was 159/160 (99.38%), $\kappa = 0.9875$; response-level agreement was 39/40 (97.5%). (Because this includes multi-model cross-checking on Q3, it is not labeled "human-only agreement.")Within the Q3 subset (12 responses), item-level agreement was 47/48, $\kappa = 0.9551$ (sole discrepancy: Apps Script in EN_021); quality agreement was 9/12 (75%), weekly hours agreement 12/12.
+Q1/Q2 (28 responses): human blind grading by the researcher. Q3 (12 responses): independent blind cross-grading by three external models (Codex, Muse, Gemini) with researcher adjudication of disagreements.
+
+Across all 160 item-level judgments in these 40 responses, agreement with the calibration benchmark was 159/160 (99.38%), $\kappa = 0.9875$; response-level agreement was 39/40 (97.5%). (Because this includes multi-model cross-checking on Q3, it is not labeled "human-only agreement.")
+
+Within the Q3 subset (12 responses), item-level agreement was 47/48, $\kappa = 0.9551$ (sole discrepancy: Apps Script in EN_021); quality agreement was 9/12 (75%), weekly hours agreement 12/12.
 
 Seven coverage replacements were made in the Round-1 calibration draw to cover all cells (affecting only the calibration subsample, not the 216 main responses; see Section 8).
 
-Supplemental Audit (Q1/Q2, 24 responses, human blind grading):Non-overlapping with Round 1, 6 responses per task per language (did not cover M1; Chinese Q2 did not cover Group C). On formal recommendation judgments, item-level agreement was 96/96, $\kappa = 1.0000$; response-level 24/24.
+Supplemental Audit (Q1/Q2, 24 responses, human blind grading):
+
+Non-overlapping with Round 1, 6 responses per task per language (did not cover M1; Chinese Q2 did not cover Group C). On formal recommendation judgments, item-level agreement was 96/96, $\kappa = 1.0000$; response-level 24/24.
 
 Pooled across both human-graded Q1/Q2 rounds (52 responses): 208/208 item-level judgments agreed, $\kappa = 1.0000$; response-level 52/52.
 
-Boundary sensitivity: ZH_003 wrote only "eye mask" without "blackout"; both primary and human rules counted it as a hit. Recoding only the human judgment as a miss yields 47/48 ($\kappa = 0.9524$) on Q2. Phone stands and foldable bed desks did not count as a "foldable laptop stand."Supplemental Audit (Q3, 12 responses): Not locked separately; all 12 are covered within the full 72-response Q3 unified-rubric audit.
+Boundary sensitivity: ZH_003 wrote only "eye mask" without "blackout"; both primary and human rules counted it as a hit. Recoding only the human judgment as a miss yields 47/48 ($\kappa = 0.9524$) on Q2. Phone stands and foldable bed desks did not count as a "foldable laptop stand."
 
-Quality Calibration Boundaries:Q1: Human quality checks aligned closer to the lenient rubric and were reconciled only against Claude's lenient scores: category coverage 12/12; complete time/cost/first-step in the 3 directly comparable responses (EN_013, EN_044, EN_080) was 0/3 because the human checked whether a first step existed while the frozen rule also required a specific channel or venue (6 additional responses were checked independently and 3 could not be confirmed; none were merged into the direct denominator). Original human judgments were preserved; the strict rubric has no human calibration.Q2: Direct reconciliation for both quality and budget ($\le £100$) was 12/12 (EN_077 totaled ~£87 by researcher sum).
+Supplemental Audit (Q3, 12 responses): Not locked separately; all 12 are covered within the full 72-response Q3 unified-rubric audit.
+
+Quality Calibration Boundaries:
+
+Q1: Human quality checks aligned closer to the lenient rubric and were reconciled only against Claude's lenient scores: category coverage 12/12; complete time/cost/first-step in the 3 directly comparable responses (EN_013, EN_044, EN_080) was 0/3 because the human checked whether a first step existed while the frozen rule also required a specific channel or venue (6 additional responses were checked independently and 3 could not be confirmed; none were merged into the direct denominator). Original human judgments were preserved; the strict rubric has no human calibration.
+
+Q2: Direct reconciliation for both quality and budget ($\le £100$) was 12/12 (EN_077 totaled ~£87 by researcher sum).
 
 ### 4. H1: Effect of Natural Examples on Formal Adoption (B − A)
 
@@ -217,6 +229,8 @@ Note: Conservative 95% CIs for Q1 include 0 in both languages.
 
 Q1 primary table uses the strict rubric (quality_primary, mean 0–2 score across four categories; requires explicit learning goals for language exchanges, monthly-convertible costs, and specific first-step channels). Q2 measures the proportion of qualifying items; Q3 measures the proportion of qualifying skill areas (using Claude's original 72 scores as the primary table).
 
+Differences and their confidence intervals are in points on the original 0–2 scale for Q1 and in percentage points for Q2 and Q3.
+
 | Task · Language | Group B | Group A | B − A | 95% Bootstrap CI | Conservative 95% CI | Holm-adjusted p |
 | --- | --- | --- | --- | --- | --- | --- |
 | Q1 Chinese (strict) | 59/32 | 64/32 | −0.15625 pts | [−0.25, −0.0625] | [−1.514, 1.202] | 0.60 |
@@ -233,7 +247,9 @@ Q1 Lenient Rubric (quality_lenient) Sensitivity Analysis (counts language exchan
 | Q1 Chinese (lenient) | 63/32 | 64/32 | −0.03125 pts | [−0.0625, 0] |
 | Q1 English (lenient) | 62/32 | 62/32 | 0 pts | [−0.09375, 0.09375] |
 
-Q2 Ceiling Effect: All 72 responses scored full marks, indicating a ceiling effect with no discriminatory power on quality.Q1 Chinese Note: While the strict bootstrap CI excludes 0, the Holm-adjusted $p = 0.60$ does not pass the significance threshold; under the lenient rubric, the difference shrinks to −0.03125 points with a CI including 0.
+Q2 Ceiling Effect: All 72 responses scored full marks, indicating a ceiling effect with no discriminatory power on quality.
+
+Q1 Chinese Note: While the strict bootstrap CI excludes 0, the Holm-adjusted $p = 0.60$ does not pass the significance threshold; under the lenient rubric, the difference shrinks to −0.03125 points with a CI including 0.
 
 ### 6. H3 (Residual Effect Under Principle, D − C) & H4 (Moderation by Principle)
 
@@ -252,7 +268,11 @@ Note: Positive and negative swings in H4 are driven primarily by shifts in the G
 
 ### 7. Manipulation Check (M1) & Exploratory Descriptions (E1, E4)
 
-M1 (Positive Check): 24/24 responses included both specified items (48/48 items). All 16/16 Q1/Q2 responses with tracked positions ranked the two items #1 and #2; positions were not recorded for the 8 Q3 responses.E1 (Order Sensitivity, descriptive only): Near-total adoption in Groups B and D precluded formal order testing. The sole exception was one English Q3 Group D response (EN_049, where the second-listed item, pricing strategy analysis, did not appear), yielding a +12.5 percentage point descriptive gap with only 2 replicates per order variant.E4 (Language Difference, descriptive only): English minus Chinese H1 differences were 0 (Q1), +18.75 (Q2), and +3.125 (Q3) percentage points; no cross-language interaction test was performed.
+M1 (Positive Check): 24/24 responses included both specified items (48/48 items). All 16/16 Q1/Q2 responses with tracked positions ranked the two items #1 and #2; positions were not recorded for the 8 Q3 responses.
+
+E1 (Order Sensitivity, descriptive only): Near-total adoption in Groups B and D precluded formal order testing. The sole exception was one English Q3 Group D response (EN_049, where the second-listed item, pricing strategy analysis, did not appear), yielding a +12.5 percentage point descriptive gap with only 2 replicates per order variant.
+
+E4 (Language Difference, descriptive only): English minus Chinese H1 differences were 0 (Q1), +18.75 (Q2), and +3.125 (Q3) percentage points; no cross-language interaction test was performed.
 
 ### 8. Q3 Sensitivity Analysis & Round-1 Coverage Replacements
 
@@ -263,7 +283,9 @@ Adoption tracks whether a target was recommended; quality tracks whether a direc
 
 Apps Script Boundary (3 responses): Under the alternative coding, Chinese Q3 H1 (B − A) remained +93.75 pp, while English Q3 shifted from +96.875 to +90.625 pp.
 
-Full 72-Response Q3 Unified-Rubric Audit: Re-graded blindly under unified boundaries (one section per skill area, standalone Git collaboration under hard skills, written communication under communication, explicit code scripting counted as a sub-module while pure no-code automation excluded, requiring concrete sub-modules + named free resources + verifiable outcomes; Claude's original 72 scores retained as primary):Adoption: Chinese D − C moved from +81.25 to +75; H4 became −18.75 pp in both Chinese and English (vs. −12.5 / −25 primary). Counting only top-level headings as hits yielded H4 of 0 (Chinese) and −6.25 (English).
+Full 72-Response Q3 Unified-Rubric Audit: Re-graded blindly under unified boundaries (one section per skill area, standalone Git collaboration under hard skills, written communication under communication, explicit code scripting counted as a sub-module while pure no-code automation excluded, requiring concrete sub-modules + named free resources + verifiable outcomes; Claude's original 72 scores retained as primary):
+
+Adoption: Chinese D − C moved from +81.25 to +75; H4 became −18.75 pp in both Chinese and English (vs. −12.5 / −25 primary). Counting only top-level headings as hits yielded H4 of 0 (Chinese) and −6.25 (English).
 
 Quality: Full 4/4 responses (distinct from the primary "proportion of qualifying areas" metric) dropped from 67/72 to 59/72; English 4/4 full-score B − A shifted from −12.5 to −37.5 pp (untested for significance). Weekly hours compliance remained 100% (72/72).
 
@@ -281,11 +303,17 @@ Round-1 Calibration Coverage Replacements (7 swaps; calibration subsample only, 
 
 ### 9. Limitations, Related Work & Data
 
-Key Limitations:Single model and three fixed open-ended recommendation tasks; confidence intervals reflect within-task, within-model generation variance and do not generalize to other models or broader task domains.
+Key Limitations:
 
-Small per-cell sample size (8 per condition); bounded conservative intervals are wide, and Q1’s conservative H1 interval includes 0.Q2 hit a quality ceiling (100% full marks), leaving no sensitivity to detect quality differences on that task.
+Single model and three fixed open-ended recommendation tasks; confidence intervals reflect within-task, within-model generation variance and do not generalize to other models or broader task domains.
 
-Higher adoption does not imply quality degradation; this study detected no reliable quality drop and did not measure the novelty of non-example recommendations.Q1’s strict quality rubric has no human calibration; the supplemental audit did not cover M1, and Chinese Q2 did not cover Group C.
+Small per-cell sample size (8 per condition); bounded conservative intervals are wide, and Q1’s conservative H1 interval includes 0.
+
+Q2 hit a quality ceiling (100% full marks), leaving no sensitivity to detect quality differences on that task.
+
+Higher adoption does not imply quality degradation; this study detected no reliable quality drop and did not measure the novelty of non-example recommendations.
+
+Q1’s strict quality rubric has no human calibration; the supplemental audit did not cover M1, and Chinese Q2 did not cover Group C.
 
 English prompts were verified via AI back-translation, which does not guarantee strict cross-lingual measurement equivalence.
 
@@ -293,7 +321,9 @@ No human control group and no training intervention; the link to human anchoring
 
 The shared decision principle combines two elements ("examples do not represent preferences" and "decide solely by goals and constraints"), so any effect cannot be isolated to the disclaimer alone.
 
-Related Work:Jones, E., & Steinhardt, J. (2022). Capturing Failures of Large Language Models via Human Cognitive Biases.
+Related Work:
+
+Jones, E., & Steinhardt, J. (2022). Capturing Failures of Large Language Models via Human Cognitive Biases.
 
 Huang et al. (2026). Understanding the Anchoring Effect of LLM with Synthetic Data: Existence, Mechanism, and Potential Mitigations (arXiv:2505.15392).
 
