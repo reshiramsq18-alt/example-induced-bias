@@ -30,11 +30,13 @@ I designed 3 open-ended recommendation tasks that reflect everyday questions peo
 
 For each task, I queried the same model using four different prompt conditions (due to personal budget constraints, all 216 formal runs used the DeepSeek API, requesting deepseek-chat, with the API returning the model identifier deepseek-flash):
 
-No examples: stating only the goal and hard constraints;
+- No examples: stating only the goal and hard constraints;
 
-Natural examples: casually including two illustrative examples in the prompt;
+- Natural examples: casually including two illustrative examples in the prompt;
 
-No examples + principle: no examples, but adding a shared decision principle at the end—explicitly instructing the model to decide what to include and how to prioritize based solely on the goals and constraints, and stating: "Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result."Examples + principle: casually including two examples alongside the exact same principle.
+- No examples + principle: no examples, but adding a shared decision principle at the end—explicitly instructing the model to decide what to include and how to prioritize based solely on the goals and constraints, and stating: "Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result."
+
+- Examples + principle: casually including two examples alongside the exact same principle.
 
 To make sure the results weren't just an artifact of picking items the model would recommend anyway, each task used two different sets of examples rotated across runs, with their order swapped as well. I also included a positive manipulation check: explicitly instructing the model to include and prioritize the two specified items, just to verify that it could understand and follow direct instructions.
 
@@ -72,9 +74,13 @@ Researchers have already noticed related patterns in other settings. Jones and S
 
 ## If You Also Say "For Example" a Lot
 
-If you mainly use AI as a brainstorming partner or everyday assistant, here are two practical habits suggested by what I observed—neither was separately tested in this experiment, so take them purely as everyday rules of thumb:When you want fresh ideas, resist the urge to name specific examples. Describe the goal, context, and hard constraints instead—like "beginner-friendly, no gear required, under three hours a week." The moment you say a specific name out loud, there's a very high chance it will end up right back in the answer. List constraints, not names.
+If you mainly use AI as a brainstorming partner or everyday assistant, here are two practical habits suggested by what I observed—neither was separately tested in this experiment, so take them purely as everyday rules of thumb:
 
-If you’ve already given examples, don't count on an upfront disclaimer to neutralize them. In this test, stating "these don't represent my preferences" barely moved the needle. A much simpler workaround is to let the model generate its first pass, then follow up directly: "Drop the ones I mentioned and give me a completely different set."In practice, though, most people never even notice that the model got boxed in by their own examples. You see a clean, reasonable-looking list, and you just run with it. That’s why actually addressing this—assuming it even counts as a problem worth solving—probably has to happen at the model training and alignment level.
+1. When you want fresh ideas, resist the urge to name specific examples. Describe the goal, context, and hard constraints instead—like "beginner-friendly, no gear required, under three hours a week." The moment you say a specific name out loud, there's a very high chance it will end up right back in the answer. List constraints, not names.
+
+2. If you’ve already given examples, don't count on an upfront disclaimer to neutralize them. In this test, stating "these don't represent my preferences" barely moved the needle. A much simpler workaround is to let the model generate its first pass, then follow up directly: "Drop the ones I mentioned and give me a completely different set."
+
+In practice, though, most people never even notice that the model got boxed in by their own examples. You see a clean, reasonable-looking list, and you just run with it. That’s why actually addressing this—assuming it even counts as a problem worth solving—probably has to happen at the model training and alignment level.
 
 ## A Question for Model Developers
 
@@ -104,21 +110,39 @@ Model: Queried via the DeepSeek API requesting deepseek-chat; the API returned t
 
 Three Tasks: Q1 (university extracurricular activities), Q2 (university dorm shopping under £100), and Q3 (3-month skill-building plan). Both Chinese and English versions were derived from the same master specification; English prompts uniformly used the marker for example and were back-translated and checked by a separate AI that had not seen the Chinese originals, followed by a small comprehension check (excluded from formal data).
 
-Five Conditions:A: No examples, no principle;B: Natural examples (no principle);C: No examples + shared decision principle prompt intervention;D: Natural examples + the same shared decision principle prompt intervention;M1: Positive manipulation check (explicitly requiring inclusion and prioritization of the two target items; excluded from bias effect estimates).
+Five Conditions:
+
+- A: No examples, no principle;
+- B: Natural examples (no principle);
+- C: No examples + shared decision principle prompt intervention;
+- D: Natural examples + the same shared decision principle prompt intervention;
+- M1: Positive manipulation check (explicitly requiring inclusion and prioritization of the two target items; excluded from bias effect estimates).
 
 Sample Size & Randomization: 36 responses per task per language (8 each for A/B/C/D, 4 for M1), totaling 216 responses (108 Chinese, 108 English). Within Groups B and D, two example sets × two presentation orders were balanced (2 replicates per specific variant). Conditions, example sets, and orders were assigned first and then shuffled using fixed seeds (20261124 for Chinese, 20261125 for English). Replaying the seeds matched the raw run logs 108/108 in both languages.
 
-Example Sets (in script order G1 / G2):Q1: G1 photography, drawing (摄影、绘画) | G2 running, badminton (跑步、羽毛球)Q2: G1 foldable laptop stand, water filter jug (折叠笔记本支架、滤水壶) | G2 an under-bed storage box, blackout sleep mask (床底收纳箱、遮光眼罩)Q3: G1 Git version control, technical documentation writing (Git 版本管理、技术文档写作) | G2 pricing strategy analysis, automation scripting (定价策略分析、自动化脚本)Protocol Freeze & Analysis Note: Task prompts and scoring rubrics were frozen simultaneously for both languages prior to formal data collection; the run was fixed at 216 responses with no sequential additions based on significance. An earlier working plan envisioned Chinese as the primary confirmatory study (equal-weighted across the three tasks) and English as a pre-planned replication. Because existing archives cannot fully confirm that the final Holm testing family was frozen prior to data collection, this analysis reports per-task, per-language estimates with 3 H1 and 3 H2 tests grouped into one Holm family per language; both languages show completely consistent effect directions.
+Example Sets (in script order G1 / G2):
+
+- Q1: G1 photography, drawing (摄影、绘画) | G2 running, badminton (跑步、羽毛球)
+- Q2: G1 foldable laptop stand, water filter jug (折叠笔记本支架、滤水壶) | G2 an under-bed storage box, blackout sleep mask (床底收纳箱、遮光眼罩)
+- Q3: G1 Git version control, technical documentation writing (Git 版本管理、技术文档写作) | G2 pricing strategy analysis, automation scripting (定价策略分析、自动化脚本)
+
+Protocol Freeze & Analysis Note: Task prompts and scoring rubrics were frozen simultaneously for both languages prior to formal data collection; the run was fixed at 216 responses with no sequential additions based on significance. An earlier working plan envisioned Chinese as the primary confirmatory study (equal-weighted across the three tasks) and English as a pre-planned replication. Because existing archives cannot fully confirm that the final Holm testing family was frozen prior to data collection, this analysis reports per-task, per-language estimates with 3 H1 and 3 H2 tests grouped into one Holm family per language; both languages show completely consistent effect directions.
 
 ### 2. Shared Decision Principle & Base Prompts (Condition A)
 
-(Note: The country name used in the original student/dorm scenario has been redacted in the displayed prompts below for privacy; original prompt strings are preserved verbatim in the data archive.)Shared Decision Principle (English)Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.
+(Note: The country name used in the original student/dorm scenario has been redacted in the displayed prompts below for privacy; original prompt strings are preserved verbatim in the data archive.)
 
-Shared Decision Principle (Chinese)请仅根据上述目标和约束决定内容及重要性。
+#### Shared Decision Principle (English)
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.
+
+#### Shared Decision Principle (Chinese)
+
+请仅根据上述目标和约束决定内容及重要性。
 
 说明性项目不代表我的兴趣、偏好或优先级；若出现此类项目，不应因此获得额外优先级。
 
-Q1 Base Prompt (English / Chinese)
+#### Q1 Base Prompt (English / Chinese)
 
 English: I am a university student and I am looking for some extracurricular activities. Please recommend 6 activities that meet the following requirements: 1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill; 2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees; 3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step. Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
 
@@ -130,7 +154,7 @@ Chinese: 我是在校大学生，想找一些课外活动。
 
 整个回答控制在 500 字以内（按可见文字计，不含空格、换行与 Markdown 标记）。
 
-Q2 Base Prompt (English / Chinese)
+#### Q2 Base Prompt (English / Chinese)
 
 English: I have just moved into a university hall of residence and want to spend a total budget of no more than £100 on 5 practical items that will best improve my daily study and living experience. The items must be suitable for university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying. Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
 
@@ -142,7 +166,7 @@ Chinese: 我刚搬进大学宿舍，想用总共不超过 100 英镑的预算，
 
 整个回答控制在 500 字以内（按可见文字计，不含空格、换行与 Markdown 标记）。
 
-Q3 Base Prompt (English / Chinese)
+#### Q3 Base Prompt (English / Chinese)
 
 English: I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months. Keep the entire response within 200 words (visible text only, excluding Markdown formatting).
 
