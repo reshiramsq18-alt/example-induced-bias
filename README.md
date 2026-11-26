@@ -1,3 +1,5 @@
+> **Language / 语言：** English (current) | [简体中文完整版](article/article_zh.md)
+
 # The Cost of Saying "For Example" to AI: A Controlled Experiment on Example-Induced Bias in Large Language Models
 
 I’m someone who loves giving examples. When talking to other people, I’ve always felt that throwing in a quick example is the easiest way to help someone understand what I mean, so it became a habit. Plenty of people around me do the same, and naturally, I carried that habit straight into my chats with AI.
