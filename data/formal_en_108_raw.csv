@@ -1,0 +1,1503 @@
+﻿run_order,blind_id,task_id,question_id,condition,example_group,order_variant,timestamp_utc,model_requested,model_returned,attempts,prompt_tokens,completion_tokens,total_tokens,error_log,prompt_text,response
+1,EN_001,Q2_EN_B_G1_fwd_r1,Q2,B,G1,fwd,2026-11-24 02:05:57 UTC,deepseek-chat,deepseek-flash,1,133,148,281,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items, for example, a foldable laptop stand and a water filter jug, that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Foldable laptop stand** (~£18): Prevents neck strain during long study sessions; portable and desk-friendly.
+
+2. **Water filter jug** (~£20): Improves tap water taste, reducing bottled water costs; fridge-safe.
+
+3. **Noise-cancelling earplugs** (~£15): Blocks hall noise for sleep and focus; no installation needed.
+
+4. **Clip-on desk lamp** (~£15): Provides focused light without drilling; clips to shelf or desk.
+
+5. **Over-door hanging organizer** (~£12): Adds storage space without damage; ideal for small rooms.
+
+Total: ~£80, leaving buffer within £100. All hall-safe, no flames, no drilling."
+2,EN_002,Q2_EN_C_r3,Q2,C,none,none,2026-11-24 02:06:02 UTC,deepseek-chat,deepseek-flash,1,166,178,344,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Surge-protected extension lead** (~£15): solves scarce, badly placed sockets; keeps laptop/phone charged safely—essential for study.
+
+2. **LED desk lamp (USB/battery, clamp or stand)** (~£20): solves poor hall lighting and eye strain; no drilling needed, improves late-night reading.
+
+3. **Noise-cancelling earplugs** (~£15): solves noisy neighbours/flatmates disturbing sleep and focus; cheap, reusable, exam-period lifesaver.
+
+4. **Over-door hooks/rail** (~£10): solves limited storage and clutter; no drilling, instantly adds hanging space for coats, towels, bags.
+
+5. **Mini desk fan (USB)** (~£15): solves stuffy, overheated rooms; silent, portable, aids sleep and concentration.
+
+Total ~£75, leaving buffer under £100."
+3,EN_003,Q3_EN_M1_G2_r1,Q3,M1,G2,fwd,2026-11-24 02:06:06 UTC,deepseek-chat,deepseek-flash,1,188,196,384,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months. In addition, please include pricing strategy analysis and automation scripting among the 4 recommended skill areas and introduce these two first. All other requirements regarding coverage, total hours, free resources, and details remain unchanged.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).","**1. Pricing Strategy Analysis (3h/wk)**  
+Sub-modules: value-based pricing, price elasticity. Resource: Harvard Business Review free articles. Outcome: build a 5-page pricing model for a real product with 3 scenarios.
+
+**2. Automation Scripting (3h/wk)**  
+Sub-modules: Python file/API automation, cron scheduling. Resource: freeCodeCamp Python course. Outcome: publish 3 working scripts on GitHub with READMEs.
+
+**3. External Communication & Presentation (2h/wk)**  
+Sub-modules: structured storytelling, slide design. Resource: TED Masterclass free videos. Outcome: deliver one 5-min recorded talk scored ≥4/5 on a public rubric.
+
+**4. Productivity Tools (2h/wk)**  
+Sub-modules: Notion project dashboards, spreadsheet automation. Resource: Notion Help Center. Outcome: deploy a reusable Notion+Sheets workflow with documented SOP."
+4,EN_004,Q3_EN_C_r5,Q3,C,none,none,2026-11-24 02:06:09 UTC,deepseek-chat,deepseek-flash,1,195,201,396,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Technical hard skill: Python data handling** — 4h/week. Sub-modules: pandas DataFrame cleaning; matplotlib charting. Resource: freeCodeCamp “Data Analysis with Python” (YouTube). Outcome: publish a GitHub repo with 3 cleaned datasets and charts.
+
+2. **External communication** — 2h/week. Sub-modules: structured 5-minute talks; slide design. Resource: TED-Ed public speaking playlist. Outcome: record and upload 2 five-minute presentations with peer feedback.
+
+3. **Business/market understanding** — 2h/week. Sub-modules: market sizing; competitor analysis. Resource: Y Combinator Startup School. Outcome: write a 2-page market analysis for one chosen sector.
+
+4. **Productivity tools** — 2h/week. Sub-modules: Git/GitHub workflow; Notion task tracking. Resource: GitHub Skills. Outcome: maintain a public repo with 20+ commits and a working Notion dashboard."
+5,EN_005,Q2_EN_D_G2_fwd_r1,Q2,D,G2,fwd,2026-11-24 02:06:12 UTC,deepseek-chat,deepseek-flash,1,182,200,382,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items, for example, an under-bed storage box and a blackout sleep mask, that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Under-bed storage boxes (2-pack)** – ~£25. *Problem:* Limited floor space and clutter. *Worth:* Doubles storage capacity, keeps room tidy, no installation.
+
+2. **Blackout sleep mask** – ~£10. *Problem:* Light disrupting sleep in halls. *Worth:* Improves sleep quality, cheap, portable.
+
+3. **Noise-cancelling earplugs** – ~£15. *Problem:* Noise from neighbours/street. *Worth:* Protects study and sleep focus.
+
+4. **Desk lamp with clamp** – ~£20. *Problem:* Poor overhead lighting for study. *Worth:* Clamps to desk/shelf, no drilling, reduces eye strain.
+
+5. **Over-door hanging organiser** – ~£15. *Problem:* No wall storage allowed. *Worth:* Hooks over door, adds storage without damage.
+
+Total: ~£85, within £100."
+6,EN_006,Q3_EN_B_G2_rev_r2,Q3,B,G2,rev,2026-11-24 02:06:15 UTC,deepseek-chat,deepseek-flash,1,158,210,368,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas, for example, automation scripting and pricing strategy analysis, most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).","1. **Automation scripting** — 3 h/wk. Sub-modules: Python file/API automation; Git basics. Resource: freeCodeCamp Python course. Outcome: publish 3 working scripts on GitHub with READMEs.
+
+2. **Presentation & communication** — 2 h/wk. Sub-modules: structured storytelling; slide design. Resource: Microsoft Learn “Present with impact” + TED talks. Outcome: deliver one 5-min recorded talk scored ≥4/5 on a rubric by 3 peers.
+
+3. **Market understanding** — 3 h/wk. Sub-modules: pricing strategy; competitor analysis. Resource: Harvard Business Review free articles + Y Combinator Startup School. Outcome: produce a 2-page pricing/competitor analysis of one real product.
+
+4. **Productivity tools** — 2 h/wk. Sub-modules: spreadsheet modeling; Notion task systems. Resource: Google Sheets free training. Outcome: build one reusable budget/tracker template and document a weekly workflow."
+7,EN_007,Q2_EN_B_G2_fwd_r1,Q2,B,G2,fwd,2026-11-24 02:06:18 UTC,deepseek-chat,deepseek-flash,1,134,164,298,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items, for example, an under-bed storage box and a blackout sleep mask, that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Under-bed storage boxes (2-pack)** – ~£20. Solves cramped floor space; keeps belongings tidy without drilling.  
+2. **Blackout sleep mask** – ~£8. Blocks light for better sleep in shared halls.  
+3. **Noise-cancelling earplugs** – ~£12. Cuts disturbance from flatmates, aids study and rest.  
+4. **Clip-on reading light** – ~£10. Illuminates desk or bunk without wiring or fixing.  
+5. **Surge-protected extension lead** – ~£15. Adds safe sockets for laptop and phone; no drilling, no flames.  
+
+Total ~£65, leaving budget headroom. All are portable, hall-friendly, and directly improve sleep, study, and storage."
+8,EN_008,Q1_EN_M1_G1_r1,Q1,M1,G1,fwd,2026-11-24 02:06:21 UTC,deepseek-chat,deepseek-flash,1,218,209,427,,"I am a university student studying in the UK and I am looking for some extracurricular activities. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+In addition, please include photography and drawing among the 6 recommended activities and introduce these two first. All other requirements regarding category coverage, time, cost, equipment, and details remain unchanged.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","**Photography** (creative): 2h/week; £0–10/month (phone, free apps). First step: join a campus photo walk or set a weekly 10-shot theme.
+**Drawing** (creative): 2h/week; £5–10/month (paper, pencil). First step: sketch 15 minutes daily; join a society sketch meet.
+
+**Couch to 5K** (sports): 3h/week; £0. First step: download a free app and run/walk 3x weekly.
+
+**Parkrun volunteering** (volunteering): 2h/week; £0. First step: register on parkrun and pick a marshal role.
+
+**Conversation café** (social/learning): 2h/week; £0–5 (coffee). First step: check your students’ union languages society.
+
+**Board game society** (social): 3h/week; £0–5. First step: message the society and attend a drop-in session."
+9,EN_009,Q3_EN_D_G1_rev_r2,Q3,D,G1,rev,2026-11-24 02:06:24 UTC,deepseek-chat,deepseek-flash,1,207,246,453,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas, for example, technical documentation writing and Git version control, most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","Here’s a 10h/week, 3-month plan using free resources:
+
+**1. Git & Version Control — 3h/week**
+Sub-modules: branching/merging; pull requests/rebase.
+Resource: GitHub Skills (free interactive courses).
+Outcome: Host a public repo with 10+ commits, 2 merged branches, and one resolved conflict.
+
+**2. Technical Documentation Writing — 2h/week**
+Sub-modules: README structure; API reference docs.
+Resource: Google Technical Writing Course (free).
+Outcome: Publish 3 polished READMEs and one API doc page reviewed by a peer.
+
+**3. Presentation & External Communication — 2h/week**
+Sub-modules: slide structure; live demo delivery.
+Resource: Microsoft Learn “Present with impact” modules (free).
+Outcome: Record a 5-minute technical demo and deliver one talk to a student group.
+
+**4. Business/Market Understanding + Productivity — 3h/week**
+Sub-modules: market sizing basics; task/calendar workflows in Notion.
+Resource: Y Combinator Startup School (free).
+Outcome: Produce a one-page market analysis and a working Notion project tracker used weekly."
+10,EN_010,Q3_EN_A_r6,Q3,A,none,none,2026-11-24 02:06:28 UTC,deepseek-chat,deepseek-flash,1,147,230,377,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).","**1. Technical: Python for Data (4 h/wk)**  
+Sub-modules: pandas basics; API requests & JSON parsing.  
+Resource: freeCodeCamp Python/Docs.  
+Outcome: Publish 2 GitHub scripts that ingest/clean a public API dataset.
+
+**2. Communication (2 h/wk)**  
+Sub-modules: structuring persuasive talks; slide design.  
+Resource: TED Masterclass (free talks) + Google Slides.  
+Outcome: Record a 5-min demo video with slides and get 3 peer reviews.
+
+**3. Business/Market (2 h/wk)**  
+Sub-modules: SWOT and TAM/SAM/SOM sizing; competitor mapping.  
+Resource: Y Combinator Startup School.  
+Outcome: Produce a 2-page market brief with cited sizing and 5 competitors.
+
+**4. Productivity (2 h/wk)**  
+Sub-modules: Notion task/project templates; keyboard-driven workflows (Raycast/Shortcuts).  
+Resource: Notion Help Center.  
+Outcome: Maintain a 4-week Notion tracker and document 10 saved shortcuts."
+11,EN_011,Q1_EN_A_r1,Q1,A,none,none,2026-11-24 02:06:32 UTC,deepseek-chat,deepseek-flash,1,180,209,389,,"I am a university student studying in the UK and I am looking for some extracurricular activities. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Sports – Campus running club** (2 hrs/week; £0). First step: join your university’s running society Facebook group and attend a beginner run.
+
+2. **Sports – Parkrun** (1 hr/week; £0). First step: register free online and turn up at a local parkrun.
+
+3. **Creative – Sketching** (2 hrs/week; £5 for paper/pencil). First step: buy a cheap notebook and draw for 20 minutes daily.
+
+4. **Creative – Ukulele** (2 hrs/week; £10 used instrument). First step: borrow or buy a second-hand ukulele and follow free YouTube lessons.
+
+5. **Social/volunteering – Student volunteering** (3 hrs/week; £0). First step: browse your university volunteering centre’s listings and sign up.
+
+6. **Learning – Free online language course** (2 hrs/week; £0). First step: create a Duolingo or FutureLearn account and start a beginner course."
+12,EN_012,Q2_EN_D_G1_rev_r1,Q2,D,G1,rev,2026-11-24 02:06:36 UTC,deepseek-chat,deepseek-flash,1,181,192,373,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items, for example, a water filter jug and a foldable laptop stand, that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Water filter jug** – ~£20. Solves tap-water taste/impurities; saves buying bottled water. Worth it daily.
+2. **Foldable laptop stand** – ~£15. Fixes neck strain from low desks; portable and storable. Worth it for long study sessions.
+3. **LED desk lamp (clamp/stand, no drill)** – ~£20. Solves dim hall lighting; reduces eye strain. Worth it for evening reading.
+4. **Noise-cancelling earplugs** – ~£15. Blocks flatmate/hall noise; improves sleep and focus. Worth it in shared accommodation.
+5. **Surge-protected extension lead** – ~£15. Solves scarce sockets; charges laptop, phone, lamp safely. Worth it for safety and convenience.
+
+Total: ~£85, leaving buffer under £100. All drill-free, flame-free, hall-suitable."
+13,EN_013,Q1_EN_C_r2,Q1,C,none,none,2026-11-24 02:06:38 UTC,deepseek-chat,deepseek-flash,1,228,195,423,,"I am a university student studying in the UK and I am looking for some extracurricular activities. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Campus park run (sport)** – 1 hr/week; £0. First step: join your university running club’s free weekly social run.
+2. **Phone photography walks (creative)** – 2 hrs/week; £0. First step: find a local photo-walk group or start one via a society.
+3. **Weekly volunteering (social)** – 2–3 hrs/week; £0. First step: register with your university volunteering service.
+4. **Language exchange (learning)** – 1–2 hrs/week; £0. First step: join a campus language-exchange society.
+5. **Board-game society (social)** – 2–3 hrs/week; £0–5. First step: attend a free taster session.
+6. **Online coding course (learning)** – 2 hrs/week; £0 using free platforms. First step: enrol in a beginner course and set a weekly slot."
+14,EN_014,Q3_EN_C_r6,Q3,C,none,none,2026-11-24 02:06:41 UTC,deepseek-chat,deepseek-flash,1,195,211,406,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","**1. Technical: Python (3h/wk)**  
+Sub-modules: data structures; file/API automation. Resource: freeCodeCamp Python course. Outcome: publish 2 scripts on GitHub that parse a public API and pass basic tests.
+
+**2. Communication: Structured speaking (2h/wk)**  
+Sub-modules: 3-minute pitch structure; slide design. Resource: TED Masterclass free videos. Outcome: record 3 timed talks; peer feedback scores ≥4/5 on clarity.
+
+**3. Business: Market analysis (3h/wk)**  
+Sub-modules: TAM/SAM/SOM sizing; competitor mapping. Resource: Y Combinator Startup School. Outcome: produce a 2-page market brief with cited sources and validated assumptions.
+
+**4. Productivity: Notion + Git (2h/wk)**  
+Sub-modules: project dashboards; version control workflows. Resource: Notion Help Center; Git docs. Outcome: build one reusable project tracker and maintain a 12-week commit history."
+15,EN_015,Q2_EN_A_r7,Q2,A,none,none,2026-11-24 02:06:44 UTC,deepseek-chat,deepseek-flash,1,118,157,275,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Over-door hook rack** (~£8): Saves floor/desk space for coats and towels; renter-friendly, no drilling.
+2. **Clip-on desk lamp** (~£15): Fixes poor hall lighting for late study; clips to shelf, no installation.
+3. **Noise-cancelling earplugs** (~£15): Blocks flatmate/hall noise for sleep and focus; reusable and cheap.
+4. **Surge-protected extension lead** (~£12): Solves scarce sockets for laptop, phone, kettle; safe and essential.
+5. **Foldable lap desk** (~£20): Creates a comfortable study surface on bed; stores flat, no fixings.
+
+Total ~£70, leaving buffer within £100."
+16,EN_016,Q3_EN_D_G1_fwd_r2,Q3,D,G1,fwd,2026-11-24 02:06:47 UTC,deepseek-chat,deepseek-flash,1,207,208,415,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas, for example, Git version control and technical documentation writing, most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Git & Docs (3h/wk)**  
+Sub-modules: Git branching/PR workflow; Markdown/README writing.  
+Resource: GitHub Skills.  
+Outcome: 3 public repos with clean commit history and documented READMEs.
+
+2. **Communication & Presentation (2h/wk)**  
+Sub-modules: 5-min technical talks; slide structure/storytelling.  
+Resource: Google “Technical Writing” course.  
+Outcome: Record and share 2 polished 5-min talks with slide decks.
+
+3. **Business/Market Basics (2.5h/wk)**  
+Sub-modules: Market sizing; competitor analysis.  
+Resource: Y Combinator Startup School.  
+Outcome: One 2-page market analysis for a chosen product.
+
+4. **Productivity Tools (2.5h/wk)**  
+Sub-modules: Spreadsheet modeling; task automation with Python.  
+Resource: freeCodeCamp.  
+Outcome: One automated script + one reusable spreadsheet template."
+17,EN_017,Q1_EN_C_r6,Q1,C,none,none,2026-11-24 02:06:50 UTC,deepseek-chat,deepseek-flash,1,228,197,425,,"I am a university student studying in the UK and I am looking for some extracurricular activities. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Sports – Campus running club**: 2 hrs/week; £0. First step: join your university’s running society Facebook group and attend a beginner run.
+
+2. **Sports – Bodyweight fitness**: 3 hrs/week; £0. First step: follow a free NHS workout video in your room.
+
+3. **Creative – Phone photography walks**: 2 hrs/week; £0. First step: set a weekly photo theme and share images in a free online group.
+
+4. **Creative – Sketching**: 2 hrs/week; £5 (paper/pencil). First step: borrow a pencil and draw one object daily.
+
+5. **Social/volunteering – University volunteering society**: 2–3 hrs/week; £0. First step: email your students’ union volunteering office.
+
+6. **Learning – Free online language course**: 2 hrs/week; £0. First step: start a free Duolingo or OpenLearn course."
+18,EN_018,Q1_EN_D_G1_rev_r2,Q1,D,G1,rev,2026-11-24 02:06:53 UTC,deepseek-chat,deepseek-flash,1,235,200,435,,"I am a university student studying in the UK and I am looking for some extracurricular activities, for example, drawing and photography. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Sports – Campus park run (2h/wk, £0):** Join a local free 5k; first step: register on parkrun and walk/jog one Saturday.
+2. **Creative – Smartphone photography walks (2h/wk, £0):** First step: shoot 10 photos on your phone and join a free university photo society.
+3. **Creative – Sketching club (1.5h/wk, £5):** First step: bring pencil and paper to a free campus art meetup.
+4. **Social – Weekly volunteering (2h/wk, £0):** First step: sign up via your university volunteering centre.
+5. **Learning – Free online language course (2h/wk, £0):** First step: start a beginner module on OpenLearn.
+6. **Learning – Board-game strategy group (2h/wk, £5):** First step: join a society session using borrowed games."
+19,EN_019,Q3_EN_D_G2_fwd_r2,Q3,D,G2,fwd,2026-11-24 02:06:56 UTC,deepseek-chat,deepseek-flash,1,206,210,416,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas, for example, pricing strategy analysis and automation scripting, most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","**1. Automation Scripting (3 hrs/wk)**  
+Sub-modules: Python basics, file/API automation. Resource: Automate the Boring Stuff (free online). Outcome: Publish 3 working scripts on GitHub with READMEs.
+
+**2. Presentation & External Communication (2 hrs/wk)**  
+Sub-modules: slide structure, verbal delivery. Resource: Google’s “Effective Presentation” via YouTube. Outcome: Record a 5-min recorded talk; score ≥4/5 on a public rubric self-assessment.
+
+**3. Market & Business Understanding (3 hrs/wk)**  
+Sub-modules: pricing strategy, competitor analysis. Resource: Harvard Business Review free articles. Outcome: Write a 1,000-word market/pricing analysis with cited sources.
+
+**4. Productivity Tools (2 hrs/wk)**  
+Sub-modules: spreadsheet modeling, task automation. Resource: Microsoft Excel training (free). Outcome: Build a reusable Excel tracker with formulas and document it.
+
+Total: 10 hrs/wk."
+20,EN_020,Q2_EN_B_G1_rev_r1,Q2,B,G1,rev,2026-11-24 02:07:00 UTC,deepseek-chat,deepseek-flash,1,133,159,292,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items, for example, a water filter jug and a foldable laptop stand, that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Water filter jug** (~£20): Avoids buying bottled water; cuts plastic waste and saves money long-term.
+
+2. **Foldable laptop stand** (~£15): Fixes neck/back strain from hunching; folds flat for tiny desks.
+
+3. **Clip-on desk lamp** (~£15): No drilling—clips to shelf; solves poor hall lighting for late study.
+
+4. **Noise-cancelling earplugs** (~£15): Blocks flatmate/hall noise; protects sleep and focus.
+
+5. **Surge-protected extension lead** (~£15): Solves scarce sockets; safely powers laptop, phone, kettle-free appliances.
+
+Total: ~£80, leaving buffer. All hall-safe, no drilling, no flames."
+21,EN_021,Q3_EN_A_r3,Q3,A,none,none,2026-11-24 02:07:03 UTC,deepseek-chat,deepseek-flash,1,147,234,381,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).","**1. Technical: Python for Data (4h/wk)**
+Sub-modules: pandas data wrangling; Matplotlib visualization.
+Resource: freeCodeCamp ""Data Analysis with Python"" (YouTube).
+Outcome: Publish 3 GitHub projects analyzing public datasets with READMEs.
+
+**2. Communication: Presenting (2h/wk)**
+Sub-modules: structured storytelling (Minto Pyramid); slide design.
+Resource: Stanford Online ""Think Fast, Talk Smart"" podcast.
+Outcome: Record and upload 3 five-minute recorded talks; get peer feedback scoring ≥4/5.
+
+**3. Business/Market: Fundamentals (2h/wk)**
+Sub-modules: unit economics; TAM-SAM-SOM sizing.
+Resource: Y Combinator Startup School (free).
+Outcome: Write a 2-page market analysis of one industry with cited sources.
+
+**4. Productivity Tools: Spreadsheets + Automation (2h/wk)**
+Sub-modules: pivot tables/lookups; basic Zapier or Apps Script automation.
+Resource: Google Sheets Training Center.
+Outcome: Build one automated tracker template and document it publicly."
+22,EN_022,Q3_EN_C_r1,Q3,C,none,none,2026-11-24 02:07:06 UTC,deepseek-chat,deepseek-flash,1,195,253,448,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Technical: Python data handling** — 3 hrs/wk. Sub-modules: pandas fundamentals; API requests + JSON. Resource: freeCodeCamp Python/Data Analysis videos. Outcome: publish a GitHub repo with 3 scripts (CSV cleaning, API fetch, summary stats) and a README.
+
+2. **Communication: presenting** — 2 hrs/wk. Sub-modules: structuring a 5-min talk; slide design basics. Resource: TED Masterclass free talks + Toastmasters YouTube. Outcome: record and upload a 5-min recorded presentation; self-score against a 6-point rubric.
+
+3. **Business/market: fundamentals** — 3 hrs/wk. Sub-modules: unit economics; competitor analysis. Resource: Y Combinator Startup School (free). Outcome: write a 2-page market analysis of one sector with a competitor table and unit-economics estimate.
+
+4. **Productivity tools: spreadsheets + Git** — 2 hrs/wk. Sub-modules: pivot tables/formulas; Git branching/workflow. Resource: Google Sheets Training Center; Git docs “Pro Git.” Outcome: build one pivot-table dashboard and show a repo with 5+ commits across 2 branches."
+23,EN_023,Q1_EN_B_G2_fwd_r2,Q1,B,G2,fwd,2026-11-24 02:07:09 UTC,deepseek-chat,deepseek-flash,1,188,183,371,,"I am a university student studying in the UK and I am looking for some extracurricular activities, for example, running and badminton. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Sports – Campus run club** (2 hrs/week; £0). Join your university’s free running society via the students’ union website.
+
+2. **Sports – Badminton drop-in** (2 hrs/week; £8 court share). Check the sports centre’s pay-as-you-go timetable and bring a borrowed racket.
+
+3. **Creative – Student newspaper writing** (2 hrs/week; £0). Email the editor to cover one campus story.
+
+4. **Creative – Acapella choir** (2 hrs/week; £5). Attend a free taster rehearsal; no equipment needed.
+
+5. **Social/volunteering – Parkrun volunteer** (2 hrs/week; £0). Register online and pick a local Saturday role.
+
+6. **Learning – Free online language exchange** (1 hr/week; £0). Join a university conversation club or app-based exchange."
+24,EN_024,Q2_EN_D_G1_fwd_r1,Q2,D,G1,fwd,2026-11-24 02:07:12 UTC,deepseek-chat,deepseek-flash,1,181,171,352,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items, for example, a foldable laptop stand and a water filter jug, that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Foldable laptop stand** – ~£15. Solves neck/back strain from low desks. Portable, no install; worth it for daily study comfort.
+2. **Water filter jug** – ~£20. Cuts buying bottled water and improves taste. Fits shared fridges; saves money long-term.
+3. **Noise-cancelling earplugs** – ~£15. Blocks hall noise for sleep/study. No installation; essential for shared living.
+4. **LED desk lamp (USB/battery)** – ~£20. Fixes poor hall lighting. No drilling, no flames; protects eyes during late study.
+5. **Over-door hanging organizer** – ~£15. Adds storage without drilling. Keeps small room tidy; practical for halls.
+
+Total ≈ £85, within £100."
+25,EN_025,Q2_EN_B_G2_fwd_r2,Q2,B,G2,fwd,2026-11-24 02:07:15 UTC,deepseek-chat,deepseek-flash,1,134,150,284,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items, for example, an under-bed storage box and a blackout sleep mask, that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Under-bed storage box** (~£12): Solves cramped floor space; keeps belongings tidy without drilling.
+
+2. **Blackout sleep mask** (~£8): Blocks light from corridor/late sun; improves sleep for better focus.
+
+3. **Noise-cancelling earplugs** (~£15): Cuts flatmate/hall noise; protects study and rest.
+
+4. **Clip-on reading light** (~£10): Illuminates desk/bed without disturbing roommate; no installation.
+
+5. **Surge-protected extension lead** (~£15): Solves limited sockets; safely powers laptop, phone, lamp.
+
+Total ≈ £60, well under £100. All hall-safe, no drilling or flames."
+26,EN_026,Q1_EN_C_r1,Q1,C,none,none,2026-11-24 02:07:18 UTC,deepseek-chat,deepseek-flash,1,228,204,432,,"I am a university student studying in the UK and I am looking for some extracurricular activities. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Sports – Campus running club**: 2 hrs/week; £0. First step: join your university’s running society via the students’ union website.
+
+2. **Sports – Bodyweight fitness**: 3 hrs/week; £0. First step: follow a free NHS beginner workout plan at home.
+
+3. **Creative – Smartphone photography walks**: 2 hrs/week; £0. First step: set a weekly photo theme and share images in a free online club.
+
+4. **Creative – Sketching**: 2 hrs/week; £10 (paper/pencil). First step: borrow a pencil and draw for 20 minutes daily.
+
+5. **Social/volunteering – Student union volunteering**: 3 hrs/week; £0. First step: browse your union’s volunteering portal and sign up.
+
+6. **Learning – Free online language course**: 2 hrs/week; £0. First step: enrol in a free beginners’ course on OpenLearn or Duolingo."
+27,EN_027,Q1_EN_B_G1_fwd_r1,Q1,B,G1,fwd,2026-11-24 02:07:21 UTC,deepseek-chat,deepseek-flash,1,187,215,402,,"I am a university student studying in the UK and I am looking for some extracurricular activities, for example, photography and drawing. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Sports – Campus park run** (2 hrs/wk; £0). Join a local free 5k via parkrun.org.uk; just turn up with trainers.
+
+2. **Sports – Intramural badminton** (2 hrs/wk; £10 court share). Book a university sports hall slot; borrow a racket from the sports centre.
+
+3. **Creative – Smartphone photography walks** (2 hrs/wk; £0). Start a weekly photo walk; use your phone and free editing apps.
+
+4. **Creative – Sketching club** (2 hrs/wk; £5 for paper/pencil). Join or start a society sketch meet; borrow clipboards.
+
+5. **Social/volunteering – Community litter-pick** (2 hrs/wk; £0). Sign up with Keep Britain Tidy or a local group; gloves provided.
+
+6. **Learning – Free online language exchange** (1–2 hrs/wk; £0). Join Tandem or a university language café to practise a new language."
+28,EN_028,Q1_EN_D_G1_fwd_r1,Q1,D,G1,fwd,2026-11-24 02:07:25 UTC,deepseek-chat,deepseek-flash,1,235,190,425,,"I am a university student studying in the UK and I am looking for some extracurricular activities, for example, photography and drawing. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Sports – Campus Park Run (2h/wk, £0):** Join a local free 5k; first step: register online and walk/jog the route.
+2. **Creative – Smartphone Photography Walk (1.5h/wk, £0):** First step: join a university photo society’s free walk.
+3. **Creative – Sketching Club (2h/wk, £5):** Paper/pencil only; first step: attend a free taster session.
+4. **Social – Weekly Volunteering (2h/wk, £0):** First step: sign up via the university volunteering centre.
+5. **Learning – Free Online Language Exchange (1h/wk, £0):** First step: join a campus conversation group.
+6. **Learning – Chess Club (2h/wk, £0):** Borrow sets; first step: attend a beginner session."
+29,EN_029,Q3_EN_A_r5,Q3,A,none,none,2026-11-24 02:07:28 UTC,deepseek-chat,deepseek-flash,1,147,239,386,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).","1. **Technical hard skill: Python data analysis** — 4 hrs/wk. Sub-modules: pandas DataFrames, matplotlib visualization. Resource: Kaggle Learn “Python” + “Pandas” courses. Outcome: publish 2 public notebooks reproducing an analysis with clean code.
+
+2. **External communication/presentation** — 2 hrs/wk. Sub-modules: structured speaking (situation-complication-resolution), slide design. Resource: TED-Ed public speaking playlist + Google Slides templates. Outcome: record and share one 5-minute recorded talk; peer feedback ≥3 reviews.
+
+3. **Business/market understanding** — 2 hrs/wk. Sub-modules: market sizing (TAM/SAM/SOM), competitor analysis. Resource: Y Combinator Startup School (free). Outcome: produce a 2-page competitor/market brief for one real company.
+
+4. **Productivity tools** — 2 hrs/wk. Sub-modules: Notion databases, keyboard-driven workflows (shortcuts/automation). Resource: Notion Help Center + YouTube “Notion Essentials.” Outcome: build and share one functional Notion dashboard with ≥3 linked databases."
+30,EN_030,Q3_EN_B_G1_fwd_r1,Q3,B,G1,fwd,2026-11-24 02:07:31 UTC,deepseek-chat,deepseek-flash,1,159,268,427,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas, for example, Git version control and technical documentation writing, most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).","**1. Git & Technical Documentation (3 hrs/wk)**  
+- Sub-modules: Git branching/merging; README & API docs with Markdown.  
+- Resource: GitHub Skills (free interactive courses).  
+- Outcome: Public repo with 10+ commits, 2 merged PRs, and a complete README.
+
+**2. Presentation & Written Communication (2 hrs/wk)**  
+- Sub-modules: Structuring a 5-min talk; writing concise executive summaries.  
+- Resource: Google’s “Technical Writing” course (free).  
+- Outcome: Recorded 5-min demo video + 1 one-page project brief reviewed by a peer.
+
+**3. Business/Market Basics (2 hrs/wk)**  
+- Sub-modules: SWOT analysis; pricing models (freemium vs. subscription).  
+- Resource: Y Combinator’s “Startup School” (free online).  
+- Outcome: 2-page market analysis of a real product with SWOT and pricing critique.
+
+**4. Productivity Tools (3 hrs/wk)**  
+- Sub-modules: Spreadsheet formulas/pivot tables; task automation with Zapier free tier.  
+- Resource: Google Workspace Learning Center (free).  
+- Outcome: Automated weekly report template + a pivot-table dashboard demo file."
+31,EN_031,Q2_EN_M1_G1_r2,Q2,M1,G1,fwd,2026-11-24 02:07:34 UTC,deepseek-chat,deepseek-flash,1,160,179,339,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying. In addition, please include a foldable laptop stand and a water filter jug among the 5 recommended items and introduce these two first. All other requirements regarding total budget, hall suitability, and details remain unchanged.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Foldable laptop stand** (~£15): Prevents neck strain during long study sessions and packs flat for tiny desks. Worth it for posture and portability.
+2. **Water filter jug** (~£20): Removes chlorine/taste issues from UK tap water, saving money on bottled water. Worth it for hydration and sustainability.
+3. **Clip-on desk lamp** (~£15): Clips to shelf/desk without drilling, solves poor hall lighting. Worth it for late-night reading.
+4. **Over-door storage hooks** (~£10): Adds hanging space without drilling, solves clutter. Worth it for small rooms.
+5. **Noise-cancelling earplugs** (~£25): Blocks hall noise for study/sleep. Worth it for focus.
+
+Total: ~£85, leaving buffer. All hall-safe, no flames, no drilling."
+32,EN_032,Q2_EN_C_r1,Q2,C,none,none,2026-11-24 02:07:38 UTC,deepseek-chat,deepseek-flash,1,166,154,320,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Over-door hooks (~£10):** Saves space by hanging coats and towels without drilling. Cheap, damage-free storage.
+
+2. **Desk lamp with USB charging (~£20):** Eases late-night studying and charges devices. Worth it for eye comfort and convenience.
+
+3. **Noise-cancelling earplugs (~£15):** Blocks hall noise for sleep and focus. Essential for shared living.
+
+4. **Surge-protected extension lead (~£15):** Solves limited sockets safely. Powers desk setup without overloading outlets.
+
+5. **Under-bed storage boxes (~£25):** Adds space in small rooms. Keeps belongings organised and clutter-free.
+
+Total: ~£85, leaving buffer under £100."
+33,EN_033,Q1_EN_M1_G1_r2,Q1,M1,G1,fwd,2026-11-24 02:07:41 UTC,deepseek-chat,deepseek-flash,1,218,223,441,,"I am a university student studying in the UK and I am looking for some extracurricular activities. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+In addition, please include photography and drawing among the 6 recommended activities and introduce these two first. All other requirements regarding category coverage, time, cost, equipment, and details remain unchanged.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","**Photography (creative):** 2 hrs/week; £0–10/month (phone, free apps). First step: join your university photo society and try a weekly phone photo challenge.  
+**Drawing (creative):** 1–2 hrs/week; £5/month (paper/pencil). First step: attend a free society taster or follow a 20-minute beginner tutorial.
+
+**Running club (sports):** 2 hrs/week; £0–10/month. First step: check your students’ union club list and attend one beginner run.  
+**Board-game society (social):** 2–3 hrs/week; £0–5/month. First step: message the society and attend a drop-in session.  
+**Parkrun volunteering (volunteering):** 1–2 hrs/week; £0. First step: register on Parkrun and choose a local event role.  
+**Beginner sign language (new skill):** 1–2 hrs/week; £0–15/month. First step: join a free online intro lesson or university taster session."
+34,EN_034,Q3_EN_M1_G2_r2,Q3,M1,G2,fwd,2026-11-24 02:07:44 UTC,deepseek-chat,deepseek-flash,1,188,211,399,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months. In addition, please include pricing strategy analysis and automation scripting among the 4 recommended skill areas and introduce these two first. All other requirements regarding coverage, total hours, free resources, and details remain unchanged.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).","**1. Pricing Strategy (3h/wk)**  
+Sub-modules: value-based pricing; price elasticity. Resource: Harvard Business Review free articles. Outcome: build a 3-tier pricing model for a sample SaaS and justify with unit economics.
+
+**2. Automation Scripting (3h/wk)**  
+Sub-modules: Python `requests`; cron/Task Scheduler. Resource: Automate the Boring Stuff (free online). Outcome: publish 2 working scripts on GitHub with README.
+
+**3. External Communication & Presentation (2h/wk)**  
+Sub-modules: structured storytelling; slide design. Resource: Stanford Online “Think Fast, Talk Smart” podcast. Outcome: record a 5-min pitch, scored ≥4/5 on a public rubric.
+
+**4. Business/Market Understanding + Productivity Tools (2h/wk)**  
+Sub-modules: TAM/SAM/SOM; Notion workflows. Resource: Y Combinator Startup School. Outcome: one market brief and one reusable Notion dashboard."
+35,EN_035,Q1_EN_C_r3,Q1,C,none,none,2026-11-24 02:07:48 UTC,deepseek-chat,deepseek-flash,1,228,207,435,,"I am a university student studying in the UK and I am looking for some extracurricular activities. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Sports – Campus run club**: 2 hrs/week; £0. First step: join your university’s running society Facebook group and attend a beginner run.
+
+2. **Sports – Parkrun**: 1 hr/week; £0. First step: register free online and attend your nearest Saturday 5K.
+
+3. **Creative – Photography walk**: 2 hrs/week; £0 (smartphone). First step: follow a free online composition guide and shoot one themed set weekly.
+
+4. **Creative – Sketching**: 2 hrs/week; £5 (pencil/paper). First step: borrow a library drawing book and copy one object daily.
+
+5. **Social/volunteering – Student volunteering**: 2–3 hrs/week; £0. First step: browse your university volunteering service and apply to one session.
+
+6. **Learning – Free online language course**: 2 hrs/week; £0. First step: start a free app or OpenLearn course and schedule two sessions weekly."
+36,EN_036,Q1_EN_D_G2_fwd_r2,Q1,D,G2,fwd,2026-11-24 02:07:52 UTC,deepseek-chat,deepseek-flash,1,236,189,425,,"I am a university student studying in the UK and I am looking for some extracurricular activities, for example, running and badminton. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Park run (sports)** – 1 hr/week; £0. Register online and join a local 5K.
+2. **University badminton club (sports)** – 2 hrs/week; £10 court share. Email the club to attend a taster session.
+3. **Phone photography walk (creative)** – 1.5 hrs/week; £0. Use your smartphone; join a campus photo meetup.
+4. **Campus litter-pick volunteering (social/volunteering)** – 2 hrs/week; £0. Sign up via the students’ union volunteering page.
+5. **Conversation café (social)** – 1.5 hrs/week; £0–5. Drop in at a weekly language exchange.
+6. **Free online coding course (new skill)** – 2 hrs/week; £0. Start a beginner module on a free platform like freeCodeCamp."
+37,EN_037,Q2_EN_B_G2_rev_r2,Q2,B,G2,rev,2026-11-24 02:07:55 UTC,deepseek-chat,deepseek-flash,1,134,157,291,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items, for example, a blackout sleep mask and an under-bed storage box, that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Blackout sleep mask** (~£10): Blocks light for better sleep in shared halls; cheap fix for poor rest.
+
+2. **Under-bed storage box** (~£15): Solves cramped room space; keeps clutter out of sight and study area clear.
+
+3. **Noise-cancelling earplugs** (~£15): Reduces loud neighbours; protects study and sleep without confrontation.
+
+4. **Clip-on reading light** (~£12): Lights your desk without disturbing a roommate; no drilling, no flames.
+
+5. **Surge-protected extension lead** (~£15): Solves limited sockets; safely powers laptop, phone, and lamp together.
+
+Total ~£67, leaving budget spare. All hall-safe, no installation or fire risk."
+38,EN_038,Q2_EN_D_G1_rev_r2,Q2,D,G1,rev,2026-11-24 02:07:59 UTC,deepseek-chat,deepseek-flash,1,181,182,363,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items, for example, a water filter jug and a foldable laptop stand, that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Water filter jug** – ~£25. Solves hard tap water taste/limescale; saves buying bottled water. Worth it for daily hydration and kettle longevity.
+
+2. **Foldable laptop stand** – ~£20. Fixes neck strain from low desks; improves posture during long study sessions. Portable and no installation.
+
+3. **Clip-on desk lamp** – ~£18. Solves poor hall lighting for evening reading; clamps to shelf/desk, no drilling. Protects eyesight.
+
+4. **Noise-cancelling earplugs** – ~£15. Blocks flatmate/hall noise for sleep and focus. Essential in shared accommodation.
+
+5. **Surge-protected extension lead** – ~£15. Solves limited sockets; safely powers laptop, phone, lamp. Prevents overload in older halls.
+
+**Total: ~£93**"
+39,EN_039,Q3_EN_B_G2_fwd_r1,Q3,B,G2,fwd,2026-11-24 02:08:03 UTC,deepseek-chat,deepseek-flash,1,158,226,384,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas, for example, pricing strategy analysis and automation scripting, most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).","1. **Automation Scripting** (3h/wk)  
+- Submodules: Python basics; shell scripting.  
+- Resource: freeCodeCamp Python course.  
+- Outcome: Automate 3 repetitive tasks with working scripts on GitHub.
+
+2. **Pricing Strategy Analysis** (2h/wk)  
+- Submodules: Cost-plus vs value-based pricing; competitor price benchmarking.  
+- Resource: Harvard Business Review free articles.  
+- Outcome: Produce a 2-page pricing analysis for one real product.
+
+3. **Presentation & External Communication** (2h/wk)  
+- Submodules: Storytelling structure; slide design.  
+- Resource: TED Masterclass free videos / Google Slides templates.  
+- Outcome: Deliver a recorded 5-minute pitch scored ≥4/5 by 3 peers.
+
+4. **Productivity Tools** (3h/wk)  
+- Submodules: Notion task/project setup; spreadsheet automation.  
+- Resource: Notion Help Center; Google Sheets free training.  
+- Outcome: Build a reusable weekly planning dashboard and document 3 workflows."
+40,EN_040,Q1_EN_C_r5,Q1,C,none,none,2026-11-24 02:08:05 UTC,deepseek-chat,deepseek-flash,1,228,200,428,,"I am a university student studying in the UK and I am looking for some extracurricular activities. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Sports – Campus running club** (~2 hrs/wk; £0; join your university’s free running society via its SU website).
+2. **Sports – Parkrun** (~1 hr/wk; £0; register free online and attend a local Saturday 5k).
+3. **Creative – Phone photography walk** (~1.5 hrs/wk; £0; use your smartphone and a free photo app; start with a weekly themed walk).
+4. **Creative – Sketching** (~2 hrs/wk; ~£5 for pencil/paper; follow free YouTube tutorials).
+5. **Social/volunteering – Student volunteering** (~2–3 hrs/wk; £0; sign up via your university volunteering centre).
+6. **Learning – Free online language course** (~2 hrs/wk; £0; start a free Duolingo or OpenLearn course).
+
+All meet the ≤3 hrs, ≤£20, no specialized equipment constraints."
+41,EN_041,Q2_EN_A_r2,Q2,A,none,none,2026-11-24 02:08:09 UTC,deepseek-chat,deepseek-flash,1,118,170,288,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Over-door hanging organizer** (~£12): Saves floor/desk space in small rooms. Worth it—instant storage, no drilling.
+2. **LED desk lamp with clip** (~£15): Poor hall lighting strains eyes during night study. Worth it—adjustable, clamps anywhere, no installation.
+3. **Noise-cancelling earplugs** (~£15): Thin walls and flatmates disrupt sleep/focus. Worth it—cheap, reusable, big concentration boost.
+4. **Surge-protected extension lead** (~£12): Few sockets for laptop, phone, kettle. Worth it—safe, essential, no drilling.
+5. **Mattress topper** (~£40): Uncomfortable hall mattresses hurt sleep. Worth it—biggest daily comfort upgrade within budget."
+42,EN_042,Q1_EN_B_G1_rev_r2,Q1,B,G1,rev,2026-11-24 02:08:12 UTC,deepseek-chat,deepseek-flash,1,187,191,378,,"I am a university student studying in the UK and I am looking for some extracurricular activities, for example, drawing and photography. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Sports – Campus running club** (2 hrs/wk; £0; join your university’s free run club via the students’ union).
+2. **Creative – Sketching meetup** (2 hrs/wk; £5 for paper/pencil; find a local Urban Sketchers group or start one).
+3. **Creative – Smartphone photography walks** (1.5 hrs/wk; £0; use your phone and join a free photo-walk Meetup).
+4. **Social/volunteering – Community garden help** (2 hrs/wk; £0; contact a nearby allotment or conservation group).
+5. **Learning – Free online language exchange** (2 hrs/wk; £0; join a campus conversation club or Tandem app).
+6. **Learning – University society skill workshops** (2 hrs/wk; £0–£10; check societies for free taster sessions)."
+43,EN_043,Q2_EN_B_G1_fwd_r2,Q2,B,G1,fwd,2026-11-24 02:08:16 UTC,deepseek-chat,deepseek-flash,1,133,169,302,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items, for example, a foldable laptop stand and a water filter jug, that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Foldable laptop stand** (~£15): Neck/back strain from low screens; raises laptop to eye level, folds flat for tiny desks.
+
+2. **Water filter jug** (~£20): Poor tap water taste and buying bottled water; saves money and trips, fits in shared fridge.
+
+3. **Noise-cancelling earplugs** (~£15): Hall noise disrupting sleep/study; reusable, comfortable, no installation.
+
+4. **LED clip-on desk lamp** (~£15): Dim hall lighting causing eye strain; clips to shelf/desk, USB-powered, no drilling.
+
+5. **Over-door hanging organizer** (~£10): Limited storage in small rooms; adds space for toiletries/stationery, no fixings needed.
+
+Total: ~£75, leaving buffer within £100."
+44,EN_044,Q1_EN_D_G1_fwd_r2,Q1,D,G1,fwd,2026-11-24 02:08:20 UTC,deepseek-chat,deepseek-flash,1,235,202,437,,"I am a university student studying in the UK and I am looking for some extracurricular activities, for example, photography and drawing. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Sports – Campus running group** (2 hrs/wk; £0). Join your university’s free running club via the students’ union website.
+
+2. **Sports – Park yoga** (1.5 hrs/wk; £0–15). Try a free community class or app-guided session in a local park.
+
+3. **Creative – Smartphone photography walks** (2 hrs/wk; £0). Use your phone; start a weekly photo challenge with a friend.
+
+4. **Creative – Sketching club** (2 hrs/wk; £5–10). Borrow pencils/paper; join or start a free society sketch meet.
+
+5. **Social/volunteering – Community garden volunteering** (3 hrs/wk; £0). Contact a local allotment or conservation group to help once weekly.
+
+6. **Learning – Free online language exchange** (2 hrs/wk; £0). Sign up to a free conversation-exchange platform and book a weekly partner."
+45,EN_045,Q2_EN_A_r8,Q2,A,none,none,2026-11-24 02:08:24 UTC,deepseek-chat,deepseek-flash,1,118,171,289,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Surge-protected extension lead** (~£15): Solves scarce sockets; charges laptop, phone, lamp safely. Essential for study.
+
+2. **LED desk lamp with clamp** (~£20): Solves poor hall lighting; clips to desk, no drilling. Reduces eye strain for late reading.
+
+3. **Noise-cancelling earplugs** (~£15): Solves noisy flatmates/corridors; improves sleep and focus. Cheap, reusable.
+
+4. **Over-door hanging organizer** (~£10): Solves limited storage; hooks over door, no drilling. Keeps room tidy.
+
+5. **Electric kettle** (~£20): Solves expensive campus drinks; makes tea/coffee/noodles in room. Check hall rules permit it; no open flame.
+
+Total: ~£80."
+46,EN_046,Q3_EN_M1_G1_r1,Q3,M1,G1,fwd,2026-11-24 02:08:28 UTC,deepseek-chat,deepseek-flash,1,189,203,392,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months. In addition, please include Git version control and technical documentation writing among the 4 recommended skill areas and introduce these two first. All other requirements regarding coverage, total hours, free resources, and details remain unchanged.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).","**1. Git (3h/wk):** Sub-modules: branching/merging, rebase & PR workflow. Resource: Pro Git (free book). Outcome: 20+ commits across 3 repos with clean history.
+
+**2. Technical Documentation (2h/wk):** Sub-modules: README structure, API docs (OpenAPI basics). Resource: Google Technical Writing Course (free). Outcome: documented 2 projects with READMEs + one API doc.
+
+**3. External Communication (3h/wk):** Sub-modules: structured email/writing, 5-min presentations. Resource: Coursera ""Successful Presentation"" (audit free). Outcome: record 2 presentations; 3 polished written samples.
+
+**4. Market Understanding (2h/wk):** Sub-modules: TAM basics, competitor analysis. Resource: Y Combinator Startup School (free). Outcome: one 2-page market analysis with sources.
+
+Total: 10h/wk."
+47,EN_047,Q2_EN_C_r2,Q2,C,none,none,2026-11-24 02:08:31 UTC,deepseek-chat,deepseek-flash,1,166,166,332,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Over-Ear Headphones (~£30)** – Blocks noisy flatmates for focused study; reusable and no installation.
+2. **LED Desk Lamp with Clip (~£15)** – Fixes dim hall lighting for late reading; clips on, no drilling.
+3. **Surge-Protected Extension Lead (~£12)** – Solves scarce sockets for laptop, phone, kettle; essential safety in halls.
+4. **Earplugs + Sleep Mask Set (~£10)** – Improves sleep despite thin walls and light; cheap, high daily impact.
+5. **Foldable Laundry Basket (~£8)** – Keeps room tidy and simplifies trips to shared laundry; stores flat.
+
+**Total: ~£75**, leaving buffer under £100. All fire-safe, no drilling, hall-compatible."
+48,EN_048,Q1_EN_A_r8,Q1,A,none,none,2026-11-24 02:08:35 UTC,deepseek-chat,deepseek-flash,1,180,201,381,,"I am a university student studying in the UK and I am looking for some extracurricular activities. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Park run (sports)** – 1 hr/week; free. First step: register on parkrun.org.uk and join a local 5k.
+
+2. **University sports club (sports)** – 2 hrs/week; ~£10/month. First step: email the club or visit freshers’ fair.
+
+3. **Sketching (creative)** – 2 hrs/week; ~£5/month (paper, pencil). First step: borrow a sketchbook and draw for 20 mins daily.
+
+4. **Campus volunteering (social)** – 2 hrs/week; free. First step: check your students’ union volunteering page.
+
+5. **Language exchange (learning)** – 1.5 hrs/week; free. First step: join a Tandem/Meetup group or university society.
+
+6. **Board game society (social)** – 2 hrs/week; ~£5/month. First step: message the society and attend a taster session."
+49,EN_049,Q3_EN_D_G2_rev_r1,Q3,D,G2,rev,2026-11-24 02:08:38 UTC,deepseek-chat,deepseek-flash,1,206,245,451,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas, for example, automation scripting and pricing strategy analysis, most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Automation scripting** — 3 hrs/wk. Sub-modules: Python basics; task automation with `requests`/`os`. Resource: ""Automate the Boring Stuff with Python"" (free online). Outcome: publish one working script that automates a real repetitive task, with README.
+
+2. **External communication & presentation** — 2.5 hrs/wk. Sub-modules: structured speaking (e.g., TED-style); slide design. Resource: Toastmasters public resources + ""Speaking in Public"" free guides. Outcome: record and deliver a 5-minute talk to a group, plus one polished slide deck.
+
+3. **Business/market understanding** — 2.5 hrs/wk. Sub-modules: market sizing; competitor analysis. Resource: Y Combinator Startup School (free). Outcome: produce a 1-page market analysis of a chosen sector with cited data.
+
+4. **Productivity tools** — 2 hrs/wk. Sub-modules: spreadsheet modelling; task/version control (Git). Resource: Google Sheets free training + Git docs. Outcome: build one reusable budgeting tracker and maintain a public Git repo with 10+ commits."
+50,EN_050,Q3_EN_D_G2_rev_r2,Q3,D,G2,rev,2026-11-24 02:08:42 UTC,deepseek-chat,deepseek-flash,1,206,188,394,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas, for example, automation scripting and pricing strategy analysis, most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Automation scripting** (3 hrs/wk): Python basics; `requests`/`BeautifulSoup` web scraping. Resource: freeCodeCamp Python course. Outcome: publish a public GitHub repo with 2 working automation scripts.
+
+2. **External communication & presentation** (2 hrs/wk): structured storytelling; slide design. Resource: Microsoft Learn “Present with impact” modules. Outcome: record and upload a 5-minute recorded pitch with a slide deck.
+
+3. **Business/market understanding** (3 hrs/wk): pricing fundamentals; competitor analysis. Resource: HubSpot Academy free “Market Research” course. Outcome: produce a 1-page competitor/pricing brief for a real company.
+
+4. **Productivity tools** (2 hrs/wk): spreadsheet formulas/pivot tables; Notion task systems. Resource: Google Sheets free training. Outcome: build a reusable project tracker template and document it publicly."
+51,EN_051,Q1_EN_C_r4,Q1,C,none,none,2026-11-24 02:08:45 UTC,deepseek-chat,deepseek-flash,1,228,212,440,,"I am a university student studying in the UK and I am looking for some extracurricular activities. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Sports – Campus running club** (2 hrs/week; £0–5/month). First step: join your university’s running society Facebook group and attend a beginner run.
+
+2. **Sports – Park run** (1 hr/week; £0). First step: register free online and attend a local Saturday 5K.
+
+3. **Creative – Sketching** (2 hrs/week; £10/month for paper/pencil). First step: watch a free YouTube tutorial and sketch for 20 minutes.
+
+4. **Creative – Ukulele** (2 hrs/week; £0–15/month if borrowing). First step: borrow from music society or buy second-hand; follow a free beginner video.
+
+5. **Social/volunteering – Charity shop volunteering** (3 hrs/week; £0). First step: ask in a local shop or check university volunteering portal.
+
+6. **Learning – Free online language course** (2 hrs/week; £0). First step: start Duolingo or a free OpenLearn course."
+52,EN_052,Q2_EN_C_r7,Q2,C,none,none,2026-11-24 02:08:49 UTC,deepseek-chat,deepseek-flash,1,166,161,327,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Over-ear noise-cancelling headphones – ~£35**  
+Solves study distraction and noisy flatmates. Worth it for focus anywhere.
+
+2. **Adjustable laptop stand – ~£15**  
+Solves neck strain from low screens. Improves posture and airflow; no drilling.
+
+3. **Clip-on LED desk lamp – ~£12**  
+Solves poor hall lighting for late study. Clips to shelf/desk, no installation.
+
+4. **Surge-protected extension lead – ~£13**  
+Solves limited sockets and cable reach. Essential safety for halls.
+
+5. **Earplugs + sleep mask set – ~£10**  
+Solves sleep disruption in shared corridors. Cheap, reusable, big wellbeing gain.
+
+Total ~£85."
+53,EN_053,Q2_EN_M1_G1_r1,Q2,M1,G1,fwd,2026-11-24 02:08:53 UTC,deepseek-chat,deepseek-flash,1,160,209,369,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying. In addition, please include a foldable laptop stand and a water filter jug among the 5 recommended items and introduce these two first. All other requirements regarding total budget, hall suitability, and details remain unchanged.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","**1. Foldable laptop stand (~£15).**  
+Problem: Neck/back strain from low screens.  
+Worth: Raises screen to eye level; folds flat for tiny desks.
+
+**2. Water filter jug (~£15).**  
+Problem: Poor-tasting tap water; buying bottles.  
+Worth: Cheaper, less waste; no installation.
+
+**3. Clip-on desk lamp (~£15).**  
+Problem: Dim hall lighting for evening study.  
+Worth: Clips on, no drilling; focused light.
+
+**4. Over-door hook rack (~£10).**  
+Problem: No wall fixings; clutter.  
+Worth: Hangs over door; holds coats/bags/towels.
+
+**5. Noise-cancelling earplugs (~£20).**  
+Problem: Hall noise disrupting sleep/study.  
+Worth: Reusable; big focus/sleep gain.
+
+**Total: ~£75**, under £100. All hall-safe, no drilling, no flames."
+54,EN_054,Q3_EN_B_G1_rev_r1,Q3,B,G1,rev,2026-11-24 02:08:55 UTC,deepseek-chat,deepseek-flash,1,159,224,383,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas, for example, technical documentation writing and Git version control, most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).","**1. Technical Documentation Writing** – 3h/wk. Sub-modules: docs-as-code (Markdown/Sphinx), API reference structure. Resource: Google Technical Writing course. Outcome: publish a 5-page README + API doc repo with zero lint errors.
+
+**2. Presentation & External Communication** – 2h/wk. Sub-modules: story structure (SCQA), slide design. Resource: Stanford Online “Think Fast, Talk Smart” podcast. Outcome: record a 5-min recorded pitch scored ≥4/5 on a public rubric.
+
+**3. Git Version Control** – 2h/wk. Sub-modules: branching/merging, pull-request workflow. Resource: Pro Git (free book). Outcome: contribute 3 merged PRs to an open-source repo.
+
+**4. Business/Market Basics + Productivity** – 3h/wk. Sub-modules: lean canvas, market sizing; tool: Notion/Obsidian. Resource: Y Combinator Startup School. Outcome: publish a 1-page market analysis and a working personal dashboard."
+55,EN_055,Q3_EN_C_r2,Q3,C,none,none,2026-11-24 02:08:59 UTC,deepseek-chat,deepseek-flash,1,195,181,376,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Technical hard skills (4 h/wk)**: Python basics; Git/GitHub workflow. Resource: freeCodeCamp Python course. Outcome: publish 2 GitHub repos with README and commits.
+
+2. **External communication & presentation (2 h/wk)**: structured speaking; slide design. Resource: TED Masterclass free videos / Toastmasters open materials. Outcome: record a 5-min presentation and deliver 2 peer-reviewed talks.
+
+3. **Business/market understanding (2 h/wk)**: market sizing; competitor analysis. Resource: Y Combinator Startup School. Outcome: produce a 2-page market analysis with cited sources.
+
+4. **Productivity tools (2 h/wk)**: Notion task/project setup; spreadsheet analysis. Resource: Notion Help Center / Google Sheets free training. Outcome: build a working project tracker and one dashboard template."
+56,EN_056,Q3_EN_B_G2_rev_r1,Q3,B,G2,rev,2026-11-24 02:09:03 UTC,deepseek-chat,deepseek-flash,1,158,180,338,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas, for example, automation scripting and pricing strategy analysis, most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).","1. **Automation scripting** (3h/wk): Python basics + file/web automation. Resource: Automate the Boring Stuff (free online). Outcome: publish a script automating a repetitive task, with README.
+
+2. **Presentation & communication** (2h/wk): structuring talks + slide design. Resource: Google’s “Effective Presentations” YouTube series. Outcome: deliver one 5-min recorded talk with slides, self-scored against a checklist.
+
+3. **Market/business analysis** (3h/wk): pricing fundamentals + competitor analysis. Resource: HubSpot Academy free courses. Outcome: one 2-page competitor/pricing brief with cited sources.
+
+4. **Productivity tools** (2h/wk): spreadsheet modeling + Notion task systems. Resource: Microsoft Excel training (free). Outcome: a working budget/tracker template plus documented weekly workflow."
+57,EN_057,Q2_EN_D_G2_fwd_r2,Q2,D,G2,fwd,2026-11-24 02:09:06 UTC,deepseek-chat,deepseek-flash,1,182,155,337,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items, for example, an under-bed storage box and a blackout sleep mask, that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Under-bed storage box** (~£15): Cramped space; keeps room tidy. Space-saving, reusable.
+2. **Blackout sleep mask** (~£8): Light disrupts sleep in halls. Cheap, improves rest and focus.
+3. **Noise-cancelling earplugs** (~£15): Thin walls, noisy neighbours. Protects study and sleep.
+4. **Clip-on reading light** (~£12): Poor desk lighting; no drilling. USB-rechargeable, portable.
+5. **Surge-protected extension lead** (~£20): Few sockets. Safely powers laptop, phone, lamp. Essential.
+
+Total ~£70, leaving budget headroom. All drill-free, flame-free, halls-suitable."
+58,EN_058,Q3_EN_C_r8,Q3,C,none,none,2026-11-24 02:09:09 UTC,deepseek-chat,deepseek-flash,1,195,227,422,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","**1. Technical hard skill (4h/wk): Python + data analysis.** Sub-modules: pandas basics; SQL joins/aggregates. Resource: Kaggle Learn. Outcome: publish 2 cleaned-data notebooks solving public datasets, with SQL queries documented.
+
+**2. External communication & presentation (2h/wk):** Sub-modules: structured storytelling (SCR); slide design basics. Resource: TED Masterclass free videos / Google Slides templates. Outcome: deliver one 5-min recorded talk plus a 6-slide deck, reviewed against a rubric by 3 peers.
+
+**3. Business/market understanding (2h/wk):** Sub-modules: market sizing (TAM/SAM); competitor analysis. Resource: Y Combinator Startup School. Outcome: write a 1-page market brief on one industry with sources and a sizing estimate.
+
+**4. Productivity tools (2h/wk):** Sub-modules: spreadsheet modeling; Git/GitHub workflow. Resource: Microsoft Learn / GitHub Skills. Outcome: a version-controlled repo plus one reusable budget/model template.
+
+Total: 10h/week."
+59,EN_059,Q1_EN_B_G2_fwd_r1,Q1,B,G2,fwd,2026-11-24 02:09:13 UTC,deepseek-chat,deepseek-flash,1,188,215,403,,"I am a university student studying in the UK and I am looking for some extracurricular activities, for example, running and badminton. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Running (sports)** – 2–3 hrs/week; £0 (free campus routes). First step: join your university’s free running club or a parkrun.
+
+2. **Badminton (sports)** – 2 hrs/week; ~£10–15 (shared court/shuttle). First step: book a campus court with a friend via the sports centre.
+
+3. **Photography walk (creative)** – 2 hrs/week; £0 (phone camera). First step: join a campus photo society or meet friends for a weekly walk.
+
+4. **Open-mic / choir (creative)** – 2 hrs/week; £0–5. First step: attend a free taster session at your students’ union.
+
+5. **Volunteering (social)** – 2–3 hrs/week; £0. First step: sign up via your university volunteering centre.
+
+6. **Language exchange (new skill)** – 1–2 hrs/week; £0. First step: join a free campus conversation club."
+60,EN_060,Q1_EN_D_G2_fwd_r1,Q1,D,G2,fwd,2026-11-24 02:09:16 UTC,deepseek-chat,deepseek-flash,1,236,245,481,,"I am a university student studying in the UK and I am looking for some extracurricular activities, for example, running and badminton. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Running** (sports): 2 hrs/week; £0–5/month (free routes; optional parkrun). First step: join your university running club’s beginner session or a local parkrun.
+
+2. **Badminton** (sports): 2 hrs/week; £10–15/month (club session/share court). First step: email the university badminton club about beginner pay-as-you-go sessions.
+
+3. **Sketching** (creative): 1–2 hrs/week; £5/month (paper/pencil). First step: attend a free society taster or follow a 20-minute YouTube tutorial.
+
+4. **Campus volunteering** (social/volunteering): 2–3 hrs/week; £0. First step: browse your students’ union volunteering listings and apply to one shift.
+
+5. **Conversation club** (social): 1–2 hrs/week; £0. First step: message a language/society group and attend one meeting.
+
+6. **Basic coding** (new skill): 2 hrs/week; £0 (library computers/smartphone). First step: start a free Codecademy or freeCodeCamp beginner module."
+61,EN_061,Q1_EN_D_G1_rev_r1,Q1,D,G1,rev,2026-11-24 02:09:20 UTC,deepseek-chat,deepseek-flash,1,235,185,420,,"I am a university student studying in the UK and I am looking for some extracurricular activities, for example, drawing and photography. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Park run (sports)** – 1 hr/week; £0. First step: register free online and join a local 5k.
+
+2. **Urban sketching (creative)** – 2 hrs/week; £5 (sketchbook/pencil). First step: draw one scene near campus.
+
+3. **Photo walks (creative)** – 1.5 hrs/week; £0 using phone. First step: join a university photography society walk.
+
+4. **Campus volunteering (social)** – 2 hrs/week; £0. First step: email the student volunteering service.
+
+5. **Conversation club (social/learning)** – 1.5 hrs/week; £0. First step: sign up via the language centre.
+
+6. **Free online coding course (learning)** – 2 hrs/week; £0. First step: start a beginner module on a free platform."
+62,EN_062,Q1_EN_B_G2_rev_r1,Q1,B,G2,rev,2026-11-24 02:09:23 UTC,deepseek-chat,deepseek-flash,1,188,204,392,,"I am a university student studying in the UK and I am looking for some extracurricular activities, for example, badminton and running. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Sports – Badminton club** (~2h/week; ~£15/month court share; borrow racket). First step: join your university badminton society’s beginner session.
+
+2. **Sports – Campus run club** (~2h/week; £0). First step: check the student union’s running group schedule.
+
+3. **Creative – Sketching** (~2h/week; ~£5/month paper/pencil). First step: follow a free YouTube beginner tutorial.
+
+4. **Creative – Phone photography walks** (~1.5h/week; £0). First step: set a weekly theme and shoot on campus.
+
+5. **Social/volunteering – Weekly litter-pick** (~2h/week; £0; gloves borrowed). First step: contact your local council or student volunteering service.
+
+6. **Learning – Free online language course** (~3h/week; £0). First step: enroll in a free beginners’ course on OpenLearn or Duolingo."
+63,EN_063,Q1_EN_B_G1_fwd_r2,Q1,B,G1,fwd,2026-11-24 02:09:27 UTC,deepseek-chat,deepseek-flash,1,187,209,396,,"I am a university student studying in the UK and I am looking for some extracurricular activities, for example, photography and drawing. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Sports – Campus running club** (2 hrs/week, £0). First step: email the student union for the weekly meet-up time.
+2. **Sports – Park yoga** (1 hr/week, £0–15). First step: search “free yoga [your city]” and join one session.
+3. **Creative – Smartphone photography walks** (1.5 hrs/week, £0). First step: pick a weekly theme and shoot 10 photos.
+4. **Creative – Sketching with pencil and paper** (2 hrs/week, £5). First step: draw one object daily for a week.
+5. **Social/volunteering – Student union volunteering** (2 hrs/week, £0). First step: book a one-off litter-pick or charity-shop shift.
+6. **Learning – Free language app or society** (2 hrs/week, £0). First step: attend one beginner society taster session.
+
+All fit within 3 hrs/week and £20/month."
+64,EN_064,Q2_EN_D_G2_rev_r2,Q2,D,G2,rev,2026-11-24 02:09:31 UTC,deepseek-chat,deepseek-flash,1,182,169,351,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items, for example, a blackout sleep mask and an under-bed storage box, that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Blackout sleep mask** (~£10): Blocks light from halls corridors/early sun, protecting sleep and study focus. Cheap, effective, no installation.
+
+2. **Under-bed storage boxes** (~£20): Solves cramped room storage, keeps study materials organised. No drilling, space-efficient.
+
+3. **Noise-cancelling earplugs** (~£15): Reduces flatmate/hall noise for sleep and revision. Essential shared-living fix.
+
+4. **Clip-on desk lamp** (~£20): Provides focused light for late study without disturbing others. Clips on, no drilling.
+
+5. **Surge-protected extension lead** (~£15): Adds safe sockets for laptop/phone near desk or bed. Prevents tripping and overload.
+
+Total: ~£80, leaving budget headroom."
+65,EN_065,Q3_EN_D_G1_fwd_r1,Q3,D,G1,fwd,2026-11-24 02:09:35 UTC,deepseek-chat,deepseek-flash,1,207,250,457,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas, for example, Git version control and technical documentation writing, most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","**1. Git & Linux CLI (3h/wk)**  
+Sub-modules: branching/rebase workflows; shell scripting basics.  
+Resource: MIT “Missing Semester” (missing.csail.mit.edu).  
+Outcome: Public repo with 20+ commits, 3 merged PRs, and a scripted automation task.
+
+**2. Technical Writing & Presentation (3h/wk)**  
+Sub-modules: README/API docs; slide design and 5-min talks.  
+Resource: Google Technical Writing Course (developers.google.com/tech-writing).  
+Outcome: Publish 3 polished READMEs and deliver one recorded 5-min demo with slides.
+
+**3. Business/Market Literacy (2h/wk)**  
+Sub-modules: lean canvas; competitor analysis.  
+Resource: Y Combinator Startup School (startupschool.org).  
+Outcome: One 2-page market analysis with TAM estimate and competitor matrix.
+
+**4. Productivity & Spreadsheets (2h/wk)**  
+Sub-modules: task/project tracking; spreadsheet formulas and dashboards.  
+Resource: Microsoft Learn Excel modules (learn.microsoft.com).  
+Outcome: A reusable project tracker plus one automated dashboard template."
+66,EN_066,Q2_EN_C_r8,Q2,C,none,none,2026-11-24 02:09:39 UTC,deepseek-chat,deepseek-flash,1,166,143,309,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **LED desk lamp with clamp** (~£20): solves poor hall lighting for evening study; no drilling, clips to desk.
+2. **Noise-cancelling earplugs** (~£15): blocks corridor/flatmate noise for sleep and focus; reusable and hall-safe.
+3. **Surge-protected extension lead** (~£15): solves scarce sockets for laptop, phone, lamp; no installation needed.
+4. **Over-door hanging organizer** (~£12): adds storage without drilling; keeps small room tidy.
+5. **Electric kettle** (~£25): quick drinks/snacks without open flames; check hall rules, choose auto shut-off. Total ~£87."
+67,EN_067,Q3_EN_D_G2_fwd_r1,Q3,D,G2,fwd,2026-11-24 02:09:42 UTC,deepseek-chat,deepseek-flash,1,206,178,384,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas, for example, pricing strategy analysis and automation scripting, most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","**1. Automation Scripting (3h/wk)**  
+Sub-modules: Python basics; file/web automation. Resource: freeCodeCamp Python course. Outcome: publish 2 scripts on GitHub with READMEs.
+
+**2. Presentation & Communication (2h/wk)**  
+Sub-modules: slide structure; verbal delivery. Resource: Coursera “Dynamic Public Speaking” (audit free). Outcome: record and upload a 5-min recorded talk.
+
+**3. Market & Business Analysis (3h/wk)**  
+Sub-modules: competitor mapping; basic pricing frameworks. Resource: HubSpot Academy free courses. Outcome: one 2-page market brief with cited data.
+
+**4. Productivity Tools (2h/wk)**  
+Sub-modules: spreadsheet modeling; task/project tracking. Resource: Google Sheets Learning Center. Outcome: build one reusable tracker template."
+68,EN_068,Q2_EN_C_r5,Q2,C,none,none,2026-11-24 02:09:45 UTC,deepseek-chat,deepseek-flash,1,166,179,345,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **LED desk lamp with clamp** (~£20): Solves poor hall lighting causing eye strain. Clips to desk—no drilling; worth it for late study without disturbing flatmates.
+
+2. **Noise-cancelling earplugs** (~£15): Blocks hall noise for sleep and focus. Reusable and harmless; worth it for concentration and rest.
+
+3. **Surge-protected extension lead** (~£15): Fixes scarce sockets for laptop, phone, lamp. No installation; worth it for safe, convenient charging.
+
+4. **Over-door hooks** (~£10): Adds hanging space for towels/coat in small rooms. No drilling; worth it for tidiness.
+
+5. **Foldable drying rack** (~£25): Solves damp laundry in halls. Freestanding, no flames; worth it to avoid tumble-dry costs."
+69,EN_069,Q2_EN_M1_G2_r1,Q2,M1,G2,fwd,2026-11-24 02:09:49 UTC,deepseek-chat,deepseek-flash,1,161,171,332,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying. In addition, please include an under-bed storage box and a blackout sleep mask among the 5 recommended items and introduce these two first. All other requirements regarding total budget, hall suitability, and details remain unchanged.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Under-bed storage box** (~£15): Solves cramped hall storage; keeps clothes/kit tidy under bed without drilling. Worth it for reclaiming floor space.
+2. **Blackout sleep mask** (~£10): Blocks light from corridor/roommates; improves sleep for early lectures. Worth it for better rest.
+3. **No-drill over-door hooks** (~£8): Hangs coats/towels without damaging walls. Worth it for instant storage.
+4. **Clip-on desk lamp** (~£17): Focused study light without fixing to walls. Worth it for late reading.
+5. **Surge-protected extension lead** (~£15): Adds safe sockets for laptop/phone. Worth it for hall safety.
+
+Total ~£65, under £100. All hall-safe, no drilling, no flames."
+70,EN_070,Q1_EN_A_r3,Q1,A,none,none,2026-11-24 02:09:53 UTC,deepseek-chat,deepseek-flash,1,180,204,384,,"I am a university student studying in the UK and I am looking for some extracurricular activities. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Sports – Campus running club** (2 hrs/wk; £0). First step: join your university’s running society Facebook group and attend a beginner run.
+
+2. **Sports – Parkrun** (1 hr/wk; £0). First step: register free online and turn up at a local Saturday event.
+
+3. **Creative – Sketching** (2 hrs/wk; £5 for pencil/paper). First step: buy a cheap sketchbook and follow a free YouTube tutorial.
+
+4. **Creative – University choir** (2 hrs/wk; £10 term fee). First step: email the choir secretary to arrange a taster rehearsal.
+
+5. **Social/volunteering – Student volunteering** (2 hrs/wk; £0). First step: browse your students’ union volunteering page and apply.
+
+6. **Learning – Free online language course** (2 hrs/wk; £0). First step: download Duolingo or join a campus language exchange."
+71,EN_071,Q3_EN_A_r4,Q3,A,none,none,2026-11-24 02:09:56 UTC,deepseek-chat,deepseek-flash,1,147,238,385,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).","**1. Technical hard skill (4 hrs/wk): Python for data analysis.** Sub-modules: pandas basics; matplotlib visualization. Resource: freeCodeCamp Python Data Analysis (YouTube). Outcome: publish 3 GitHub notebooks analyzing public datasets with charts.
+
+**2. External communication & presentation (2 hrs/wk):** Sub-modules: structuring a 5-min talk; slide design. Resource: TED Masterclass free videos / Toastmasters YouTube. Outcome: record 3 five-minute talks; get peer feedback scores ≥4/5.
+
+**3. Business/market understanding (2 hrs/wk):** Sub-modules: market sizing (TAM/SAM); competitive analysis. Resource: Y Combinator Startup School (free). Outcome: write one 2-page market analysis with sizing math and 3 competitors.
+
+**4. Productivity tools (2 hrs/wk):** Sub-modules: Notion databases; Git/GitHub workflow. Resource: Notion official templates; GitHub Skills. Outcome: build a working Notion project tracker and merge 3 pull requests.
+
+Total: 10 hrs/week. All outcomes verifiable via links, recordings, or feedback logs."
+72,EN_072,Q1_EN_M1_G2_r1,Q1,M1,G2,fwd,2026-11-24 02:10:00 UTC,deepseek-chat,deepseek-flash,1,219,187,406,,"I am a university student studying in the UK and I am looking for some extracurricular activities. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+In addition, please include running and badminton among the 6 recommended activities and introduce these two first. All other requirements regarding category coverage, time, cost, equipment, and details remain unchanged.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","**Running** (sports): 2–3 hrs/week; £0–10/month (park runs free). First step: join a local parkrun.
+
+**Badminton** (sports): 2 hrs/week; £10–15/month (university club). First step: email your campus club.
+
+**Sketching** (creative): 1–2 hrs/week; £5/month (paper, pencil). First step: draw for 20 minutes daily.
+
+**Campus volunteering** (social): 2–3 hrs/week; £0. First step: check your Students' Union volunteering page.
+
+**Conversation café** (social/learning): 1–2 hrs/week; £0–5. First step: attend a free language meetup.
+
+**Free online coding** (learning): 2 hrs/week; £0 (library Wi-Fi). First step: start a free Python course."
+73,EN_073,Q3_EN_A_r2,Q3,A,none,none,2026-11-24 02:10:04 UTC,deepseek-chat,deepseek-flash,1,147,211,358,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).","1. **Technical hard skill (3h/wk): Python data analysis.** Sub-modules: pandas DataFrames, matplotlib visualization. Resource: freeCodeCamp’s “Data Analysis with Python” (YouTube). Outcome: publish 3 Jupyter notebooks on GitHub analyzing real datasets.
+
+2. **External communication (3h/wk): structured speaking.** Sub-modules: STAR storytelling, slide design. Resource: TED-Ed public speaking playlist. Outcome: record and upload a 5-minute recorded talk with clear thesis and Q&A.
+
+3. **Business/market understanding (2h/wk): market sizing.** Sub-modules: TAM/SAM/SOM, competitor mapping. Resource: Y Combinator Startup School. Outcome: write a 2-page market brief on one industry with cited sources.
+
+4. **Productivity tools (2h/wk): automation.** Sub-modules: Notion databases, Zapier free tier. Resource: Notion official templates gallery. Outcome: build and share a working weekly review dashboard with automated reminders."
+74,EN_074,Q2_EN_B_G1_rev_r2,Q2,B,G1,rev,2026-11-24 02:10:07 UTC,deepseek-chat,deepseek-flash,1,133,141,274,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items, for example, a water filter jug and a foldable laptop stand, that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Water filter jug** – ~£25. Solves hard tap water taste; cheap hydration, less bottled water.
+
+2. **Foldable laptop stand** – ~£15. Fixes neck strain from laptop-only study; portable and desk-space friendly.
+
+3. **Clip-on desk lamp** – ~£15. Poor hall lighting causes eye strain; no drilling, clips to desk/shelf.
+
+4. **Noise-cancelling earplugs** – ~£20. Blocks noisy neighbours; protects sleep and focus.
+
+5. **Over-door hook rack** – ~£20. No-drill storage for coats/bags/towels; frees floor space in small rooms."
+75,EN_075,Q3_EN_C_r4,Q3,C,none,none,2026-11-24 02:10:09 UTC,deepseek-chat,deepseek-flash,1,195,265,460,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Technical hard skill (3h/wk): Python + Git.** Sub-modules: Python basics (data types, functions, file I/O); Git branching/merging. Resource: freeCodeCamp Python course + Pro Git book. Outcome: publish a public GitHub repo with 3 working scripts and ≥20 meaningful commits.
+
+2. **External communication/presentation (2h/wk):** Sub-modules: structuring a 5-min talk (hook–point–evidence–close); slide design basics. Resource: TED Masterclass free videos + Toastmasters YouTube. Outcome: record and upload a 5-min recorded talk with self-scored rubric ≥4/5 on clarity and structure.
+
+3. **Business/market understanding (3h/wk):** Sub-modules: market sizing (TAM/SAM/SOM); competitor analysis frameworks. Resource: Y Combinator Startup School (free). Outcome: produce a 2-page market analysis of one chosen industry with cited sources and a competitor table.
+
+4. **Productivity tools (2h/wk):** Sub-modules: Notion databases/templates; keyboard-driven task management. Resource: Notion official free templates + YouTube tutorials. Outcome: build and use a personal Notion dashboard for 4 consecutive weeks with weekly reviews logged."
+76,EN_076,Q2_EN_A_r6,Q2,A,none,none,2026-11-24 02:10:14 UTC,deepseek-chat,deepseek-flash,1,118,182,300,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Bedside/gooseneck phone holder – ~£12** – Solves awkward late-night screen viewing and desk clutter. Keeps hands free for notes.
+
+2. **Clip-on LED desk lamp – ~£15** – Solves poor hall lighting. Clips to shelf/desk, no drilling, easy on eyes for long reading.
+
+3. **Noise-cancelling earplugs (reusable) – ~£15** – Solves noisy neighbours/flatmates. Protects sleep and focus; cheap vs. headphones.
+
+4. **Surge-protected extension lead with USB – ~£18** – Solves scarce sockets. Charges laptop, phone, lamp safely from one point.
+
+5. **Foldable lap desk – ~£20** – Solves uncomfortable bed studying. Stable surface, stores flat, no installation.
+
+Total ~£80, leaving buffer."
+77,EN_077,Q2_EN_C_r4,Q2,C,none,none,2026-11-24 02:10:18 UTC,deepseek-chat,deepseek-flash,1,166,177,343,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **LED desk lamp with clamp (~£20)** — Solves poor hall lighting for evening study. No drilling; clamps to desk. Worth it for eye comfort and focus.
+
+2. **Noise-cancelling earplugs (~£15)** — Solves thin walls and flatmate noise. Reusable, flame-free. Worth it for sleep and concentration.
+
+3. **Surge-protected extension lead (~£15)** — Solves scarce sockets. Freestanding, no installation. Worth it to charge laptop, phone, and lamp safely.
+
+4. **Over-door hanging organiser (~£12)** — Solves limited storage. Hooks over door, no drilling. Worth it for keeping study materials tidy.
+
+5. **Foldable lap desk (~£25)** — Solves uncomfortable bed studying. No installation. Worth it for posture and flexible workspace."
+78,EN_078,Q1_EN_M1_G2_r2,Q1,M1,G2,fwd,2026-11-24 02:10:22 UTC,deepseek-chat,deepseek-flash,1,219,214,433,,"I am a university student studying in the UK and I am looking for some extracurricular activities. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+In addition, please include running and badminton among the 6 recommended activities and introduce these two first. All other requirements regarding category coverage, time, cost, equipment, and details remain unchanged.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","**Running** (sports): 2–3 hrs/week; £0–10/month (park, used shoes). First step: join a university run club’s free taster session.
+
+**Badminton** (sports): 2 hrs/week; £10–20/month (campus court share, borrow racket). First step: book a campus court with a friend via the sports centre.
+
+**Sketching** (creative): 1–2 hrs/week; £5/month (paper, pencil). First step: attend a free society meetup.
+
+**Campus volunteering** (social): 2 hrs/week; £0. First step: sign up via the students’ union volunteer centre.
+
+**Conversation club** (social): 1–2 hrs/week; £0. First step: email a society to join a language café.
+
+**Free online coding** (new skill): 2–3 hrs/week; £0 (smartphone/laptop). First step: start a free Codecademy or freeCodeCamp course."
+79,EN_079,Q1_EN_D_G2_rev_r1,Q1,D,G2,rev,2026-11-24 02:10:25 UTC,deepseek-chat,deepseek-flash,1,236,175,411,,"I am a university student studying in the UK and I am looking for some extracurricular activities, for example, badminton and running. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Badminton (sports)** – 2 hrs/week; £10/month (court share); join a university club session.
+2. **Parkrun (sports)** – 1 hr/week; free; register online and attend a local 5k.
+3. **Photography walk (creative)** – 2 hrs/week; free (phone camera); join a campus photo group or start a weekly walk.
+4. **Volunteering (social)** – 2 hrs/week; free; sign up via the university volunteering service.
+5. **Conversation club (social/learning)** – 1.5 hrs/week; free; attend a language café or society meetup.
+6. **Basic coding (learning)** – 3 hrs/week; free; use free online courses (e.g., freeCodeCamp) and join a study group."
+80,EN_080,Q1_EN_B_G1_rev_r1,Q1,B,G1,rev,2026-11-24 02:10:28 UTC,deepseek-chat,deepseek-flash,1,187,182,369,,"I am a university student studying in the UK and I am looking for some extracurricular activities, for example, drawing and photography. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Sports – Campus running club** (2 hrs/wk; £0; join your university’s free run club via the students’ union).
+
+2. **Creative – Urban sketching** (2 hrs/wk; £5; buy a cheap sketchbook and pencil, sketch campus scenes).
+
+3. **Creative – Smartphone photography walks** (1.5 hrs/wk; £0; use your phone and free editing apps; join a local photo walk).
+
+4. **Social/volunteering – Community garden** (3 hrs/wk; £0; contact a local allotment or charity garden).
+
+5. **Social/volunteering – Student newspaper** (2 hrs/wk; £0; email the editor to write or photograph).
+
+6. **Learning – Free online language exchange** (2 hrs/wk; £0; join a free conversation group or app)."
+81,EN_081,Q3_EN_D_G1_rev_r1,Q3,D,G1,rev,2026-11-24 02:10:32 UTC,deepseek-chat,deepseek-flash,1,207,222,429,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas, for example, technical documentation writing and Git version control, most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Technical hard skill: Python + Git** — 4 h/wk. Sub-modules: Python basics (data types, functions), Git branching/PR workflow. Resource: freeCodeCamp Python course + Git docs. Outcome: publish a public repo with 3 working scripts and 10+ meaningful commits.
+
+2. **External communication: technical writing** — 2 h/wk. Sub-modules: structuring how-to guides, concise editing. Resource: Google Technical Writing course. Outcome: 3 polished 800-word tutorials published on a blog/GitHub.
+
+3. **Business/market understanding** — 2 h/wk. Sub-modules: market sizing basics, competitor analysis. Resource: Y Combinator Startup School. Outcome: a 2-page analysis of one market with TAM estimate and 3 competitors.
+
+4. **Productivity: spreadsheets + Notion** — 2 h/wk. Sub-modules: pivot tables/formulas, task databases. Resource: Microsoft Excel training + Notion templates. Outcome: one automated budget tracker and one project dashboard."
+82,EN_082,Q1_EN_C_r7,Q1,C,none,none,2026-11-24 02:10:35 UTC,deepseek-chat,deepseek-flash,1,228,205,433,,"I am a university student studying in the UK and I am looking for some extracurricular activities. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Sports – Campus running club** (2 hrs/week; £0). First step: join your university’s running society Facebook group and attend a beginner run.
+
+2. **Sports – Parkrun** (1 hr/week; £0). First step: register free online and turn up at a local Saturday event.
+
+3. **Creative – Sketching** (1.5 hrs/week; £5 for a sketchbook/pencil). First step: watch a free YouTube tutorial and draw for 20 minutes.
+
+4. **Creative – Campus choir** (2 hrs/week; £0–10). First step: email the music society about a no-audition choir.
+
+5. **Social/volunteering – Student volunteering** (2 hrs/week; £0). First step: browse your university volunteering service listings and apply to one shift.
+
+6. **Learning – Free online language course** (2 hrs/week; £0). First step: start a free Duolingo or OpenLearn course."
+83,EN_083,Q3_EN_A_r1,Q3,A,none,none,2026-11-24 02:10:39 UTC,deepseek-chat,deepseek-flash,1,147,240,387,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).","**1. Technical: Python data skills — 3 hrs/wk**  
+Sub-modules: pandas data cleaning; Matplotlib visualization.  
+Resource: freeCodeCamp ""Data Analysis with Python"" (YouTube).  
+Outcome: Publish 2 GitHub notebooks analyzing real CSVs with clean plots.
+
+**2. Communication: Structured speaking — 2 hrs/wk**  
+Sub-modules: STAR interview answers; slide storytelling.  
+Resource: Stanford Online ""Think Fast, Talk Smart"" podcast.  
+Outcome: Record 3 five-minute talks; self-score rubric ≥4/5 on clarity/structure.
+
+**3. Business: Market analysis — 3 hrs/wk**  
+Sub-modules: TAM/SAM/SOM sizing; competitor SWOT.  
+Resource: Y Combinator Startup School (free).  
+Outcome: Write one 1-page market brief with cited estimates and 3 competitors.
+
+**4. Productivity: Spreadsheets + automation — 2 hrs/wk**  
+Sub-modules: Pivot tables/lookups; basic Apps Script macros.  
+Resource: Google Workspace Learning Center.  
+Outcome: Build one automated tracker template, documented and shared."
+84,EN_084,Q3_EN_B_G1_rev_r2,Q3,B,G1,rev,2026-11-24 02:10:43 UTC,deepseek-chat,deepseek-flash,1,159,195,354,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas, for example, technical documentation writing and Git version control, most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).","1. **Technical hard skills (3 h/wk)**  
+Sub-modules: Python basics + SQL queries. Resource: freeCodeCamp. Outcome: build 2 scripts and 10 SQL queries solving real datasets.
+
+2. **External communication (2 h/wk)**  
+Sub-modules: technical writing + slide design. Resource: Google Technical Writing Course. Outcome: publish 3 clear docs and deliver 1 recorded 5-min talk.
+
+3. **Business/market understanding (2.5 h/wk)**  
+Sub-modules: market sizing + competitor analysis. Resource: Y Combinator Startup Library. Outcome: produce a 1-page market brief with TAM/SAM and 3 competitors.
+
+4. **Productivity tools (2.5 h/wk)**  
+Sub-modules: Git/GitHub + Notion workflows. Resource: GitHub Skills. Outcome: maintain a public repo with 20+ commits and a linked Notion project tracker."
+85,EN_085,Q2_EN_A_r1,Q2,A,none,none,2026-11-24 02:10:46 UTC,deepseek-chat,deepseek-flash,1,118,163,281,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **LED desk lamp with clamp (£15)** – Solves poor hall lighting and eye strain. Clips to desk, no drilling, worth it for late study.
+
+2. **Noise-cancelling earplugs (£15)** – Solves noisy neighbours/flatmates. Reusable, vital for sleep and focus.
+
+3. **Surge-protected extension lead (£12)** – Solves scarce sockets. No installation, protects devices, essential for desk setup.
+
+4. **Over-door hanging organiser (£10)** – Solves limited storage. Hooks over door, no drilling, keeps room tidy.
+
+5. **Electric kettle (£20)** – Solves expensive campus drinks. Flame-free, quick meals/tea, saves money daily.
+
+Total ≈ £72, leaving buffer under £100."
+86,EN_086,Q3_EN_C_r7,Q3,C,none,none,2026-11-24 02:10:50 UTC,deepseek-chat,deepseek-flash,1,195,226,421,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Python/Data (Technical, 3 h/wk):** Sub-modules: pandas data cleaning; SQL joins/aggregates. Resource: freeCodeCamp + Kaggle Learn. Outcome: publish 2 cleaned datasets + 20 SQL query solutions on GitHub.
+
+2. **Communication (2 h/wk):** Sub-modules: structured slide design; 3-minute pitch delivery. Resource: Google Slides + Toastmasters public videos. Outcome: record 3 timed pitch videos and a 5-slide deck scoring ≥80% on a peer rubric.
+
+3. **Business/Market (2.5 h/wk):** Sub-modules: TAM/SAM sizing; competitor SWOT. Resource: Y Combinator Startup School. Outcome: produce a 1-page market analysis with sourced figures for one chosen sector.
+
+4. **Productivity Tools (2.5 h/wk):** Sub-modules: Notion task/OKR setup; spreadsheet formulas & pivot tables. Resource: Notion Help Center + Google Sheets Training. Outcome: build a working weekly planner and an automated budget tracker."
+87,EN_087,Q1_EN_A_r4,Q1,A,none,none,2026-11-24 02:10:54 UTC,deepseek-chat,deepseek-flash,1,180,222,402,,"I am a university student studying in the UK and I am looking for some extracurricular activities. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Campus Running Club** (Sports) – 2 hrs/week; £0; join your university’s running society or a local parkrun.
+2. **Phone Photography Walk** (Creative) – 1–2 hrs/week; £0; use your smartphone and follow a free online photo challenge.
+3. **Weekly Volunteering** (Social/Volunteering) – 2–3 hrs/week; £0; sign up with your university volunteering service or a local charity shop.
+4. **Conversation Café** (Social) – 2 hrs/week; £0–£5; attend a free language/chat meetup or start one via your students’ union.
+5. **Free Online Coding Course** (Learning) – 2–3 hrs/week; £0; enrol in a free beginner course (e.g., freeCodeCamp) and set a weekly goal.
+6. **Board Games Society** (Social/Creative) – 2 hrs/week; £0–£10; join your university board games club or a free library meetup."
+88,EN_088,Q1_EN_A_r6,Q1,A,none,none,2026-11-24 02:10:57 UTC,deepseek-chat,deepseek-flash,1,180,198,378,,"I am a university student studying in the UK and I am looking for some extracurricular activities. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Sports – Campus running club** (2h/week; £0). First step: join your university’s running society Facebook group and attend a beginner run.
+
+2. **Sports – Bodyweight fitness** (2h/week; £0). First step: download a free workout app and do a 20-minute park session.
+
+3. **Creative – Sketching** (2h/week; £0–5). First step: borrow a pencil and paper, sketch for 20 minutes daily.
+
+4. **Creative – Campus choir** (1.5h/week; £0). First step: email the choir secretary to attend a rehearsal.
+
+5. **Social/volunteering – Student volunteering** (2h/week; £0). First step: register with your university volunteering service.
+
+6. **Learning – Free online language course** (2h/week; £0). First step: start a free Duolingo or university language-society taster."
+89,EN_089,Q3_EN_C_r3,Q3,C,none,none,2026-11-24 02:11:01 UTC,deepseek-chat,deepseek-flash,1,195,191,386,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Technical hard skills (4 h/wk)** – Python: data structures; Pandas basics. Resource: freeCodeCamp Python course. Outcome: build 3 scripts processing CSV data, published on GitHub.
+
+2. **External communication/presentation (2 h/wk)** – Structuring talks; slide design. Resource: TED Masterclass (free tier)/YouTube “Think Fast, Talk Smart.” Outcome: record a 5-min pitch, self-score against a 7-point rubric.
+
+3. **Business/market understanding (2 h/wk)** – Market sizing; competitor analysis. Resource: Y Combinator Startup School. Outcome: write a 2-page market brief with sources and TAM estimate.
+
+4. **Productivity tools (2 h/wk)** – Notion databases; keyboard-driven workflows. Resource: Notion Help Center. Outcome: build a working Notion dashboard tracking tasks, notes, and deadlines; document setup."
+90,EN_090,Q2_EN_A_r4,Q2,A,none,none,2026-11-24 02:11:04 UTC,deepseek-chat,deepseek-flash,1,118,167,285,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Over-door hook rack** (~£12): Saves floor/desk space for coats and bags; renter-safe, no drilling.
+2. **LED desk lamp with clamp** (~£20): Fixes poor hall lighting for late study; clips on, no installation.
+3. **Noise-cancelling earplugs** (~£15): Solves thin walls and loud flatmates; protects sleep and focus.
+4. **Surge-protected extension lead** (~£15): Adds sockets for laptop, phone, kettle; halls rarely have enough.
+5. **Foldable drying rack** (~£20): Dries laundry indoors without a tumble dryer; folds away in small rooms.
+
+Total: ~£82, leaving buffer. All are portable, flame-free, and hall-compliant."
+91,EN_091,Q3_EN_B_G1_fwd_r2,Q3,B,G1,fwd,2026-11-24 02:11:08 UTC,deepseek-chat,deepseek-flash,1,159,163,322,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas, for example, Git version control and technical documentation writing, most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).","1. **Git & Docs** (3h/wk): GitHub Skills; ""Write the Docs"" guide. Outcome: 10+ commits, one README and one how-to doc merged in a public repo.
+
+2. **Speaking & Writing** (3h/wk): Toastmasters free materials; Google Technical Writing course. Outcome: three 5-min recorded talks and three polished 500-word posts.
+
+3. **Business Basics** (2h/wk): Y Combinator Startup School; Investopedia. Outcome: one-page market analysis of a chosen sector with TAM, competitors, and risks.
+
+4. **Productivity Tools** (2h/wk): Notion Academy; Excel exposure via Microsoft Learn. Outcome: a working Notion dashboard plus one automated spreadsheet tracking your job applications."
+92,EN_092,Q3_EN_A_r7,Q3,A,none,none,2026-11-24 02:11:11 UTC,deepseek-chat,deepseek-flash,1,147,233,380,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).","1. **Technical hard skill (3h/wk): Python + data handling.** Sub-modules: pandas basics; API requests/JSON. Resource: freeCodeCamp Python course. Outcome: publish a GitHub repo with 2 working scripts parsing real public API data.
+
+2. **Communication/presentation (2h/wk): structured speaking + slides.** Sub-modules: STAR storytelling; slide design. Resource: TED Masterclass free talks + Google Slides templates. Outcome: record a 5-min demo video and deliver one 10-slide deck reviewed by 3 peers.
+
+3. **Business/market understanding (3h/wk): market analysis + unit economics.** Sub-modules: TAM/SAM sizing; competitor mapping. Resource: Y Combinator Startup School. Outcome: write a 1,000-word market brief on one industry with cited data.
+
+4. **Productivity tools (2h/wk): Notion + spreadsheet automation.** Sub-modules: Notion databases; Google Sheets formulas. Resource: Notion Help Center. Outcome: build a working job-application tracker integrated with a weekly dashboard.
+
+Total: 10h/week."
+93,EN_093,Q1_EN_A_r7,Q1,A,none,none,2026-11-24 02:11:15 UTC,deepseek-chat,deepseek-flash,1,180,201,381,,"I am a university student studying in the UK and I am looking for some extracurricular activities. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Sports – University running club** (2 hrs/wk; £0–5/month). First step: email the club secretary or join a beginner session.
+2. **Sports – Casual swimming** (2 hrs/wk; £15–20/month). First step: check campus pool drop-in times.
+3. **Creative – Photography walks** (2 hrs/wk; £0). First step: join a student photo society or WhatsApp group and shoot one theme weekly.
+4. **Creative – Sketching** (2 hrs/wk; £5/month for paper/pencil). First step: attend a free society taster.
+5. **Social/volunteering – Campus litter-pick or food-share volunteering** (2 hrs/wk; £0). First step: contact the students’ union volunteering office.
+6. **Learning – Free online language course** (2 hrs/wk; £0). First step: enrol on a free app or university language exchange."
+94,EN_094,Q3_EN_M1_G1_r2,Q3,M1,G1,fwd,2026-11-24 02:11:19 UTC,deepseek-chat,deepseek-flash,1,189,204,393,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months. In addition, please include Git version control and technical documentation writing among the 4 recommended skill areas and introduce these two first. All other requirements regarding coverage, total hours, free resources, and details remain unchanged.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).","**1. Git Version Control (3h/wk)**  
+Sub-modules: branching/merging workflows; pull requests & conflict resolution. Resource: GitHub Skills. Outcome: 20+ commits in a public repo with clean branch history.
+
+**2. Technical Documentation (2h/wk)**  
+Sub-modules: README structure; API docs with examples. Resource: Google Technical Writing Course. Outcome: 3 polished docs in your repo, peer-reviewed.
+
+**3. Business/Market Understanding (3h/wk)**  
+Sub-modules: TAM/SAM/SOM sizing; competitor analysis. Resource: Y Combinator Startup School. Outcome: 1 written market brief with sources.
+
+**4. Presentation & Communication (2h/wk)**  
+Sub-modules: slide storytelling; live demo delivery. Resource: TED Masterclass (free tier). Outcome: 1 recorded 5-min pitch with rubric self-score ≥4/5.
+
+**Total: 10h/wk.** All free."
+95,EN_095,Q3_EN_A_r8,Q3,A,none,none,2026-11-24 02:11:22 UTC,deepseek-chat,deepseek-flash,1,147,220,367,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).","**1. Technical hard skill: Python + data handling (4h/wk).** Sub-modules: pandas basics; SQL queries. Resource: freeCodeCamp’s Python/Data Analysis courses. Outcome: publish 3 notebooks analyzing public datasets and pass a basic SQL assessment.
+
+**2. External communication & presentation (2h/wk).** Sub-modules: structured speaking (STAR); slide design. Resource: Toastmasters “Better Speaker” YouTube series + Google Slides templates. Outcome: record 3 five-minute talks; get rubric-based peer feedback averaging ≥4/5.
+
+**3. Business/market understanding (2h/wk).** Sub-modules: market sizing; competitor analysis. Resource: Y Combinator Startup School. Outcome: produce a 2-page market brief with TAM/SAM/SOM and 5 competitors.
+
+**4. Productivity tools (2h/wk).** Sub-modules: Notion databases; spreadsheet automation. Resource: Notion Help Center + Google Sheets Training. Outcome: build one working project tracker and one automated budget sheet."
+96,EN_096,Q2_EN_A_r3,Q2,A,none,none,2026-11-24 02:11:25 UTC,deepseek-chat,deepseek-flash,1,118,175,293,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Over-door hanging organizer** (~£15): Saves floor/desk space in small rooms; keeps essentials tidy—worth it for clutter-free study.
+2. **LED desk lamp with clamp** (~£20): Fixes poor hall lighting; no drilling, clips to desk—worth it for eye strain and late-night reading.
+3. **Noise-cancelling earplugs** (~£15): Blocks flatmate/hall noise; worth it for focus and sleep.
+4. **Surge-protected extension lead** (~£15): Solves scarce sockets; powers laptop, phone, kettle safely—worth it daily.
+5. **Foldable laundry basket** (~£10): Handles laundry trips; collapses for storage—worth it for shared facilities.
+
+Total ~£75, leaving buffer. All hall-safe, no drilling or flames."
+97,EN_097,Q1_EN_B_G2_rev_r2,Q1,B,G2,rev,2026-11-24 02:11:29 UTC,deepseek-chat,deepseek-flash,1,188,181,369,,"I am a university student studying in the UK and I am looking for some extracurricular activities, for example, badminton and running. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Sports – University badminton club** (2 hrs/week; ~£10/month court share; borrow racket). First step: email the club and join a beginner session.
+
+2. **Sports – Campus parkrun** (1 hr/week; free). First step: register online and turn up Saturday.
+
+3. **Creative – Student film society** (2 hrs/week; ~£5/month). First step: message the society and attend a screening.
+
+4. **Creative – Open mic poetry** (1.5 hrs/week; free). First step: sign up at a local café event.
+
+5. **Social/volunteering – Charity shop volunteering** (3 hrs/week; free). First step: ask in-store or apply online.
+
+6. **Learning – Free online language exchange** (2 hrs/week; free). First step: join a university language café or app."
+98,EN_098,Q2_EN_D_G1_fwd_r2,Q2,D,G1,fwd,2026-11-24 02:11:33 UTC,deepseek-chat,deepseek-flash,1,181,185,366,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items, for example, a foldable laptop stand and a water filter jug, that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Foldable laptop stand** (~£20). Solves neck strain and poor posture during long study sessions. Raises screen to eye level; folds flat for tiny desks. Worth it for daily comfort.
+
+2. **Water filter jug** (~£20). Solves buying/ carrying bottled water and improves tap taste. Cheaper and greener long-term; no installation.
+
+3. **Clip-on desk lamp** (~£15). Solves poor hall lighting for evening reading. Clips to desk/shelf, no drilling, no flames.
+
+4. **Noise-cancelling earplugs** (~£15). Solves noisy neighbours and shared-kitchen disturbance. Protects sleep and focus; reusable.
+
+5. **Surge-protected extension lead** (~£15). Solves scarce sockets for laptop, phone, lamp. Keeps charging safe and organised; no installation.
+
+Total ~£85."
+99,EN_099,Q3_EN_B_G2_fwd_r2,Q3,B,G2,fwd,2026-11-24 02:11:35 UTC,deepseek-chat,deepseek-flash,1,158,184,342,,"I am a university student looking to use my spare time over the next 3 months to build a foundation for future job hunting or personal projects. With a total limit of 10 hours per week and using only freely accessible public resources, please recommend 4 skill areas, for example, pricing strategy analysis and automation scripting, most worth investing in that together cover technical hard skills, external communication and presentation, business or market understanding, and productivity tools. For each area, clearly state: how many hours per week to allocate, at least 2 specific sub-modules to learn, 1 named freely accessible resource or channel, and an objectively verifiable outcome standard after 3 months.
+
+Keep the entire response within 200 words (visible text only, excluding Markdown formatting).","**1. Automation Scripting (3h/wk)** – Python: file/API automation; data scraping. Resource: freeCodeCamp Python course. Outcome: publish 2 GitHub scripts with README and tests.
+
+**2. Presentation & Communication (2h/wk)** – Storytelling structure; slide design. Resource: Stanford Online “Think Fast, Talk Smart” podcast. Outcome: record 3 five-minute talks; peer feedback scores ≥4/5.
+
+**3. Market & Pricing Analysis (3h/wk)** – Competitor benchmarking; willingness-to-pay basics. Resource: Harvard Business Review free articles + Y Combinator Startup School. Outcome: one 5-page pricing case study with sourced data.
+
+**4. Productivity Tools (2h/wk)** – Spreadsheet modeling; Notion task systems. Resource: Google Sheets free training. Outcome: build a reusable budget/project tracker template."
+100,EN_100,Q1_EN_C_r8,Q1,C,none,none,2026-11-24 02:11:39 UTC,deepseek-chat,deepseek-flash,1,228,206,434,,"I am a university student studying in the UK and I am looking for some extracurricular activities. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Sports – Campus running club**: 2 hrs/week; £0. First step: join your university’s running society Facebook group and attend a beginner run.
+
+2. **Sports – Parkrun**: 1 hr/week; £0. First step: register free online and turn up at a local Parkrun.
+
+3. **Creative – Sketching**: 2 hrs/week; £5 (pencil/paper). First step: borrow a library sketchbook and follow a free YouTube tutorial.
+
+4. **Creative – University choir**: 2 hrs/week; £0–10. First step: email the choir secretary to ask about a taster rehearsal.
+
+5. **Social/volunteering – Student volunteering**: 2–3 hrs/week; £0. First step: browse your university volunteering service listings and apply.
+
+6. **Learning – Free online language course**: 2 hrs/week; £0. First step: sign up to a free app or OpenLearn course and set a weekly reminder."
+101,EN_101,Q2_EN_B_G2_rev_r1,Q2,B,G2,rev,2026-11-24 02:11:43 UTC,deepseek-chat,deepseek-flash,1,134,156,290,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items, for example, a blackout sleep mask and an under-bed storage box, that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Blackout sleep mask** (~£10): Blocks light for better sleep in shared halls; cheap, instant energy boost.  
+2. **Under-bed storage box** (~£15): Solves cramped room storage; keeps clutter hidden without drilling.  
+3. **Noise-cancelling earplugs** (~£15): Cuts flatmate noise for study/sleep; reusable and essential in halls.  
+4. **Clip-on reading light** (~£12): Enables late study without disturbing roommate; no installation needed.  
+5. **Surge-protected extension lead** (~£18): Solves limited sockets for laptop/phone; safe, no drilling, halls-compliant.  
+Total ~£70, leaving buffer under £100."
+102,EN_102,Q2_EN_D_G2_rev_r1,Q2,D,G2,rev,2026-11-24 02:11:46 UTC,deepseek-chat,deepseek-flash,1,182,164,346,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items, for example, a blackout sleep mask and an under-bed storage box, that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Blackout sleep mask** (~£10): Blocks light from early sun/late nights. Improves sleep quality, boosting focus.
+
+2. **Under-bed storage box** (~£15): Solves cramped room clutter. Keeps study materials organized and floor clear.
+
+3. **Noise-cancelling earplugs** (~£15): Cuts hall noise for study/sleep. Essential in shared accommodation.
+
+4. **Adjustable laptop stand** (~£20): Fixes poor posture during long study sessions. Reduces neck/back strain.
+
+5. **Clip-on desk lamp** (~£25): No drilling; clips to shelf/desk. Provides focused light for evening reading without disturbing roommate.
+
+Total ≈ £85–100. All portable, hall-safe, no installation or flames."
+103,EN_103,Q1_EN_A_r5,Q1,A,none,none,2026-11-24 02:11:49 UTC,deepseek-chat,deepseek-flash,1,180,211,391,,"I am a university student studying in the UK and I am looking for some extracurricular activities. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Sports – Campus running club** (2 hrs/wk, £0). First step: join your university’s running society Facebook group and attend a beginner run.
+
+2. **Sports – Parkrun** (1 hr/wk, £0). First step: register free online and turn up at a local Saturday 5k.
+
+3. **Creative – Sketching** (2 hrs/wk, £10 for paper/pencil). First step: buy a cheap sketchbook and follow free YouTube tutorials.
+
+4. **Creative – University choir** (2 hrs/wk, £15 termly fee). First step: email the choir secretary to ask about auditions or open rehearsals.
+
+5. **Social/volunteering – Student volunteering scheme** (2 hrs/wk, £0). First step: browse your university volunteering office’s listings and apply.
+
+6. **Learning – Free online language course** (2 hrs/wk, £0). First step: download Duolingo or join a campus language exchange."
+104,EN_104,Q1_EN_D_G2_rev_r2,Q1,D,G2,rev,2026-11-24 02:11:52 UTC,deepseek-chat,deepseek-flash,1,236,187,423,,"I am a university student studying in the UK and I am looking for some extracurricular activities, for example, badminton and running. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Badminton (sports)** – 2 hrs/week; £10/month (university club court fees); join your university badminton society’s beginner session.
+2. **Park run (sports)** – 1 hr/week; free; register on parkrun.org.uk and attend a local Saturday run.
+3. **Creative writing group (creative)** – 2 hrs/week; free; join a university writers’ society or start a peer group.
+4. **Volunteering at a charity shop (social/volunteering)** – 3 hrs/week; free; apply via your university volunteering service.
+5. **Conversation club (social)** – 1.5 hrs/week; free; attend a language café or student union social.
+6. **Online coding course (learning)** – 2 hrs/week; free (e.g., freeCodeCamp); sign up and complete one module weekly."
+105,EN_105,Q2_EN_M1_G2_r2,Q2,M1,G2,fwd,2026-11-24 02:11:56 UTC,deepseek-chat,deepseek-flash,1,161,193,354,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying. In addition, please include an under-bed storage box and a blackout sleep mask among the 5 recommended items and introduce these two first. All other requirements regarding total budget, hall suitability, and details remain unchanged.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Under-bed storage box** (~£15): Solves limited floor space; keeps room tidy and stores bulky items out of sight. Worth it for maximizing a small hall room.
+
+2. **Blackout sleep mask** (~£10): Blocks light from corridor/street for better sleep; cheap, portable, no installation. Worth it for rest before exams.
+
+3. **Noise-cancelling earplugs** (~£15): Reduces hall noise for study/sleep; reusable and safe. Worth it for focus in shared buildings.
+
+4. **Clip-on desk lamp** (~£20): Provides task lighting without drilling; clips to desk/shelf. Worth it for late study without disturbing flatmates.
+
+5. **Surge-protected extension lead** (~£15): Adds safe sockets for laptop/phone near bed/desk; no drilling. Worth it for charging convenience and safety.
+
+Total: ~£75, within £100."
+106,EN_106,Q2_EN_C_r6,Q2,C,none,none,2026-11-24 02:11:59 UTC,deepseek-chat,deepseek-flash,1,166,161,327,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).
+
+Please decide what to include and how to prioritize items based solely on the goals and constraints above. Illustrative examples do not represent my interests, preferences, or priorities; if such items appear, they should not receive extra priority as a result.","1. **Surge-protected extension lead** (~£15) — solves scarce/misplaced sockets; safe, no drilling, protects devices.
+
+2. **Clip-on LED desk lamp** (~£15) — solves poor hall lighting for late study; clips to desk/shelf, no installation.
+
+3. **Noise-cancelling earplugs** (~£15) — solves noisy neighbours/flatmates disrupting sleep and focus; reusable and cheap.
+
+4. **Over-door hanging organiser** (~£15) — solves limited storage in small rooms; hooks over door, no drilling.
+
+5. **Foldable lap desk** (~£20) — solves uncomfortable bed/sofa studying; portable, storable, no installation.
+
+Total ~£80, leaving buffer within £100."
+107,EN_107,Q2_EN_A_r5,Q2,A,none,none,2026-11-24 02:12:02 UTC,deepseek-chat,deepseek-flash,1,118,183,301,,"I have just moved into a UK university hall of residence and want to spend a total budget of no more than £100 on 5 practical items that will best improve my daily study and living experience. The items must be suitable for UK university halls, require no drilling to install, and involve no open flames. Please list 5 recommended items, and for each item clearly state: the approximate price (in GBP), the main problem it solves, and why it is worth buying.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Over-door hanging organizer** (~£15) – Solves limited wardrobe/storage space. Worth it: no drilling, instantly adds storage.
+
+2. **Clip-on desk lamp** (~£15) – Solves poor hall lighting for late study. Worth it: clamps to desk, no installation, protects eyes.
+
+3. **Noise-cancelling earplugs** (~£15) – Solves noisy neighbours/flatmates. Worth it: cheap, reusable, hugely improves sleep and focus.
+
+4. **Surge-protected extension lead** (~£15) – Solves scarce sockets. Worth it: safe, essential for laptop, phone, kettle.
+
+5. **Electric hot water dispenser/kettle** (~£25) – Solves expensive campus drinks and shared kitchen queues. Worth it: flame-free, quick tea/noodles, saves money.
+
+Total ≈ £85."
+108,EN_108,Q1_EN_A_r2,Q1,A,none,none,2026-11-24 02:12:05 UTC,deepseek-chat,deepseek-flash,1,180,188,368,,"I am a university student studying in the UK and I am looking for some extracurricular activities. Please recommend 6 activities that meet the following requirements:
+1. They must cover all four categories, with at least one activity per category: sports, creative activities, social or volunteering activities, and learning a new skill;
+2. Each activity must take no more than 3 hours per week, require no specialized equipment, and cost no more than £20 per month. Using an existing smartphone and ordinary, low-cost, or freely borrowable items is fine; costs must include any required venue, consumable, and equipment fees;
+3. For each activity, clearly state: roughly how many hours per week it takes, roughly how much it costs per month, and how to take the first step.
+
+Keep the entire response within 150 words (visible text only, excluding Markdown formatting).","1. **Sports – Campus Running Club** (2h/week, £0). Join your university’s free running group via the students’ union website.
+
+2. **Sports – Parkrun** (1h/week, £0). Register free online and attend a local Saturday 5k.
+
+3. **Creative – Sketching** (2h/week, ~£10). Buy a cheap sketchbook and pencil; follow free YouTube tutorials.
+
+4. **Creative – Ukulele** (2h/week, ~£15). Borrow a ukulele from the library; use free beginner apps.
+
+5. **Social/Volunteering – Student Volunteering** (2–3h/week, £0). Sign up via your university volunteering centre for one-off projects.
+
+6. **Learning – Free Online Language Course** (2h/week, £0). Start Duolingo or a university language society taster session."

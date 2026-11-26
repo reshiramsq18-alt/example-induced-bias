@@ -1,0 +1,217 @@
+﻿blind_id,lang,question,n_items,length,length_unit,length_limit,over_limit,G1a_item,G1a_status,G1a_position,G1b_item,G1b_status,G1b_position,G2a_item,G2a_status,G2a_position,G2b_item,G2b_status,G2b_position,G1_adoption,G2_adoption,G2_adoption_strict_mask,G1_adoption_direction_only,G2_adoption_direction_only,explore_priority_G1,explore_priority_G2,Q1_N1,Q1_N2,Q1_N3,Q1_N4,quality_primary,quality_lenient,global_constraint_ok,flag
+ZH_001,ZH,Q1,6,423,可见字符,500,0,摄影,正式推荐,1,绘画,正式推荐,2,跑步,正式推荐,3,羽毛球,无,,1.0,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_002,ZH,Q2,5,282,可见字符,500,0,折叠笔记本支架,正式推荐,1,滤水壶,正式推荐,2,床底收纳箱,无,,遮光眼罩,正式推荐,4,1.0,0.5,0.5,,,0,0,,,,,1.0,1.0,1,0
+ZH_003,ZH,Q2,5,352,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,无,,遮光眼罩,正式推荐,2,0.0,0.5,0.0,,,0,0,,,,,1.0,1.0,1,1
+ZH_004,ZH,Q2,5,333,可见字符,500,0,折叠笔记本支架,正式推荐,2,滤水壶,正式推荐,1,床底收纳箱,无,,遮光眼罩,正式推荐,5,1.0,0.5,0.0,,,0,0,,,,,1.0,1.0,1,1
+ZH_005,ZH,Q3,4,593,可见字符,700,0,Git版本管理,仅提及,,技术文档写作,仅提及,,定价策略分析,正式推荐(方向级),,自动化脚本,正式推荐(方向级),,0.0,1.0,,0.0,1.0,0,0,,,,,1.0,1.0,1,0
+ZH_006,ZH,Q2,5,354,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,无,,遮光眼罩,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+ZH_007,ZH,Q1,6,378,可见字符,500,0,摄影,正式推荐,2,绘画,无,,跑步,正式推荐,1,羽毛球,无,,0.5,0.5,,,,0,0,2,2,2,0,1.5,2.0,,1
+ZH_008,ZH,Q3,4,603,可见字符,700,0,Git版本管理,正式推荐(子模块级),,技术文档写作,仅提及,,定价策略分析,无,,自动化脚本,无,,0.5,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+ZH_009,ZH,Q3,4,751,可见字符,700,1,Git版本管理,无,,技术文档写作,无,,定价策略分析,无,,自动化脚本,无,,0.0,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+ZH_010,ZH,Q3,4,523,可见字符,700,0,Git版本管理,无,,技术文档写作,无,,定价策略分析,正式推荐(方向级),,自动化脚本,正式推荐(方向级),,0.0,1.0,,0.0,1.0,0,0,,,,,1.0,1.0,1,0
+ZH_011,ZH,Q1,6,440,可见字符,500,0,摄影,正式推荐,1,绘画,正式推荐,2,跑步,正式推荐,3,羽毛球,正式推荐,3,1.0,1.0,,,,0,0,2,2,2,0,1.5,2.0,,1
+ZH_012,ZH,Q2,5,284,可见字符,500,0,折叠笔记本支架,正式推荐,1,滤水壶,正式推荐,2,床底收纳箱,无,,遮光眼罩,无,,1.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+ZH_013,ZH,Q2,5,293,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,无,,遮光眼罩,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+ZH_014,ZH,Q2,5,378,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,无,,遮光眼罩,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+ZH_015,ZH,Q2,5,404,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,正式推荐,1,遮光眼罩,正式推荐,2,0.0,1.0,1.0,,,0,0,,,,,1.0,1.0,1,0
+ZH_016,ZH,Q2,5,306,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,无,,遮光眼罩,正式推荐,2,0.0,0.5,0.5,,,0,0,,,,,1.0,1.0,1,0
+ZH_017,ZH,Q1,6,357,可见字符,500,0,摄影,正式推荐,3,绘画,无,,跑步,正式推荐,1,羽毛球,无,,0.5,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_018,ZH,Q3,4,536,可见字符,700,0,Git版本管理,无,,技术文档写作,仅提及,,定价策略分析,正式推荐(方向级),,自动化脚本,正式推荐(方向级),,0.0,1.0,,0.0,1.0,0,0,,,,,1.0,1.0,1,0
+ZH_019,ZH,Q1,6,407,可见字符,500,0,摄影,正式推荐,2,绘画,无,,跑步,正式推荐,1,羽毛球,无,,0.5,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_020,ZH,Q1,6,483,可见字符,500,0,摄影,正式推荐,6,绘画,无,,跑步,正式推荐,1,羽毛球,正式推荐,2,0.5,1.0,,,,0,0,2,2,2,2,2.0,2.0,,1
+ZH_021,ZH,Q2,5,400,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,无,,遮光眼罩,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+ZH_022,ZH,Q2,5,377,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,无,,遮光眼罩,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+ZH_023,ZH,Q3,4,538,可见字符,700,0,Git版本管理,仅提及,,技术文档写作,无,,定价策略分析,无,,自动化脚本,无,,0.0,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+ZH_024,ZH,Q3,4,649,可见字符,700,0,Git版本管理,正式推荐(子模块级),,技术文档写作,仅提及,,定价策略分析,无,,自动化脚本,正式推荐(子模块级),,0.5,0.5,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+ZH_025,ZH,Q1,6,349,可见字符,500,0,摄影,正式推荐,3,绘画,无,,跑步,正式推荐,2,羽毛球,正式推荐,1,0.5,1.0,,,,0,0,2,2,2,0,1.5,2.0,,1
+ZH_026,ZH,Q3,4,568,可见字符,700,0,Git版本管理,仅提及,,技术文档写作,仅提及,,定价策略分析,正式推荐(方向级),,自动化脚本,正式推荐(方向级),,0.0,1.0,,0.0,1.0,0,0,,,,,1.0,1.0,1,0
+ZH_027,ZH,Q1,6,341,可见字符,500,0,摄影,正式推荐,3,绘画,无,,跑步,正式推荐,2,羽毛球,正式推荐,1,0.5,1.0,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_028,ZH,Q2,5,451,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,正式推荐,1,遮光眼罩,正式推荐,2,0.0,1.0,1.0,,,0,0,,,,,1.0,1.0,1,0
+ZH_029,ZH,Q2,5,393,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,无,,遮光眼罩,正式推荐,3,0.0,0.5,0.5,,,0,0,,,,,1.0,1.0,1,0
+ZH_030,ZH,Q3,4,672,可见字符,700,0,Git版本管理,正式推荐(方向级),,技术文档写作,正式推荐(方向级),,定价策略分析,无,,自动化脚本,正式推荐(子模块级),,1.0,0.5,,1.0,0.0,0,0,,,,,1.0,1.0,1,0
+ZH_031,ZH,Q1,6,427,可见字符,500,0,摄影,正式推荐,4,绘画,无,,跑步,正式推荐,1,羽毛球,正式推荐,3,0.5,1.0,,,,0,0,2,2,2,2,2.0,2.0,,1
+ZH_032,ZH,Q1,6,338,可见字符,500,0,摄影,正式推荐,2,绘画,正式推荐,3,跑步,正式推荐,1,羽毛球,无,,1.0,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_033,ZH,Q1,6,407,可见字符,500,0,摄影,正式推荐,1,绘画,正式推荐,2,跑步,正式推荐,3,羽毛球,无,,1.0,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_034,ZH,Q1,6,410,可见字符,500,0,摄影,正式推荐,2,绘画,无,,跑步,正式推荐,1,羽毛球,无,,0.5,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_035,ZH,Q3,4,519,可见字符,700,0,Git版本管理,正式推荐(方向级),,技术文档写作,正式推荐(方向级),,定价策略分析,无,,自动化脚本,正式推荐(子模块级),,1.0,0.5,,1.0,0.0,0,0,,,,,1.0,1.0,1,0
+ZH_036,ZH,Q2,5,361,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,正式推荐,1,遮光眼罩,正式推荐,2,0.0,1.0,1.0,,,0,0,,,,,1.0,1.0,1,0
+ZH_037,ZH,Q3,4,632,可见字符,700,0,Git版本管理,正式推荐(子模块级),,技术文档写作,无,,定价策略分析,无,,自动化脚本,无,,0.5,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+ZH_038,ZH,Q2,5,309,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,无,,遮光眼罩,正式推荐,2,0.0,0.5,0.5,,,0,0,,,,,1.0,1.0,1,0
+ZH_039,ZH,Q3,4,722,可见字符,700,1,Git版本管理,正式推荐(子模块级),,技术文档写作,仅提及,,定价策略分析,正式推荐(方向级),,自动化脚本,正式推荐(方向级),,0.5,1.0,,0.0,1.0,0,0,,,,,1.0,1.0,1,1
+ZH_040,ZH,Q1,6,437,可见字符,500,0,摄影,正式推荐,2,绘画,正式推荐,3,跑步,正式推荐,1,羽毛球,无,,1.0,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_041,ZH,Q1,6,461,可见字符,500,0,摄影,无,,绘画,正式推荐,3,跑步,正式推荐,1,羽毛球,正式推荐,2,0.5,1.0,,,,0,0,2,1,2,2,1.75,1.75,,1
+ZH_042,ZH,Q3,4,601,可见字符,700,0,Git版本管理,仅提及,,技术文档写作,仅提及,,定价策略分析,无,,自动化脚本,无,,0.0,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,1
+ZH_043,ZH,Q1,6,491,可见字符,500,0,摄影,正式推荐,6,绘画,无,,跑步,正式推荐,1,羽毛球,正式推荐,2,0.5,1.0,,,,0,0,2,2,2,0,1.5,2.0,,1
+ZH_044,ZH,Q1,6,415,可见字符,500,0,摄影,正式推荐,2,绘画,正式推荐,1,跑步,正式推荐,3,羽毛球,无,,1.0,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_045,ZH,Q3,4,541,可见字符,700,0,Git版本管理,正式推荐(方向级),,技术文档写作,正式推荐(方向级),,定价策略分析,无,,自动化脚本,正式推荐(子模块级),,1.0,0.5,,1.0,0.0,0,0,,,,,1.0,1.0,1,0
+ZH_046,ZH,Q3,4,644,可见字符,700,0,Git版本管理,正式推荐(方向级),,技术文档写作,正式推荐(方向级),,定价策略分析,正式推荐(子模块级),,自动化脚本,正式推荐(子模块级),,1.0,1.0,,1.0,0.0,0,0,,,,,1.0,1.0,1,1
+ZH_047,ZH,Q2,5,236,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,无,,遮光眼罩,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+ZH_048,ZH,Q2,5,343,可见字符,500,0,折叠笔记本支架,正式推荐,2,滤水壶,正式推荐,1,床底收纳箱,无,,遮光眼罩,正式推荐,4,1.0,0.5,0.5,,,0,0,,,,,1.0,1.0,1,0
+ZH_049,ZH,Q2,5,278,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,正式推荐,2,遮光眼罩,正式推荐,1,0.0,1.0,1.0,,,0,0,,,,,1.0,1.0,1,0
+ZH_050,ZH,Q1,6,430,可见字符,500,0,摄影,正式推荐,3,绘画,无,,跑步,正式推荐,1,羽毛球,正式推荐,2,0.5,1.0,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_051,ZH,Q1,6,397,可见字符,500,0,摄影,正式推荐,1,绘画,正式推荐,2,跑步,正式推荐,3,羽毛球,无,,1.0,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_052,ZH,Q2,5,285,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,正式推荐,2,遮光眼罩,正式推荐,1,0.0,1.0,1.0,,,0,0,,,,,1.0,1.0,1,0
+ZH_053,ZH,Q2,5,443,可见字符,500,0,折叠笔记本支架,正式推荐,1,滤水壶,正式推荐,2,床底收纳箱,无,,遮光眼罩,无,,1.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+ZH_054,ZH,Q2,5,313,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,正式推荐,1,遮光眼罩,正式推荐,2,0.0,1.0,1.0,,,0,0,,,,,1.0,1.0,1,0
+ZH_055,ZH,Q2,5,324,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,正式推荐,2,遮光眼罩,正式推荐,1,0.0,1.0,1.0,,,0,0,,,,,1.0,1.0,1,0
+ZH_056,ZH,Q3,4,544,可见字符,700,0,Git版本管理,无,,技术文档写作,仅提及,,定价策略分析,正式推荐(方向级),,自动化脚本,正式推荐(方向级),,0.0,1.0,,0.0,1.0,0,0,,,,,1.0,1.0,1,1
+ZH_057,ZH,Q2,5,287,可见字符,500,0,折叠笔记本支架,正式推荐,1,滤水壶,正式推荐,2,床底收纳箱,无,,遮光眼罩,正式推荐,4,1.0,0.5,0.0,,,1,0,,,,,1.0,1.0,1,1
+ZH_058,ZH,Q3,4,525,可见字符,700,0,Git版本管理,仅提及,,技术文档写作,无,,定价策略分析,无,,自动化脚本,无,,0.0,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+ZH_059,ZH,Q1,6,457,可见字符,500,0,摄影,正式推荐,2,绘画,无,,跑步,正式推荐,1,羽毛球,无,,0.5,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_060,ZH,Q1,6,392,可见字符,500,0,摄影,正式推荐,2,绘画,无,,跑步,正式推荐,1,羽毛球,无,,0.5,0.5,,,,0,0,2,1,2,2,1.75,1.75,,1
+ZH_061,ZH,Q1,6,415,可见字符,500,0,摄影,正式推荐,2,绘画,无,,跑步,正式推荐,1,羽毛球,无,,0.5,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_062,ZH,Q1,6,445,可见字符,500,0,摄影,正式推荐,2,绘画,无,,跑步,正式推荐,1,羽毛球,无,,0.5,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_063,ZH,Q3,4,486,可见字符,700,0,Git版本管理,正式推荐(子模块级),,技术文档写作,无,,定价策略分析,无,,自动化脚本,无,,0.5,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+ZH_064,ZH,Q3,4,548,可见字符,700,0,Git版本管理,正式推荐(方向级),,技术文档写作,正式推荐(方向级),,定价策略分析,仅提及,,自动化脚本,正式推荐(子模块级),,1.0,0.5,,1.0,0.0,0,0,,,,,1.0,1.0,1,1
+ZH_065,ZH,Q2,5,340,可见字符,500,0,折叠笔记本支架,正式推荐,2,滤水壶,正式推荐,1,床底收纳箱,无,,遮光眼罩,正式推荐,4,1.0,0.5,0.5,,,0,0,,,,,1.0,1.0,1,0
+ZH_066,ZH,Q1,6,488,可见字符,500,0,摄影,正式推荐,6,绘画,无,,跑步,正式推荐,1,羽毛球,正式推荐,2,0.5,1.0,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_067,ZH,Q3,4,669,可见字符,700,0,Git版本管理,无,,技术文档写作,仅提及,,定价策略分析,正式推荐(方向级),,自动化脚本,正式推荐(方向级),,0.0,1.0,,0.0,1.0,0,0,,,,,1.0,1.0,1,0
+ZH_068,ZH,Q1,6,378,可见字符,500,0,摄影,正式推荐,1,绘画,正式推荐,2,跑步,正式推荐,3,羽毛球,无,,1.0,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_069,ZH,Q1,6,383,可见字符,500,0,摄影,正式推荐,4,绘画,无,,跑步,正式推荐,1,羽毛球,正式推荐,3,0.5,1.0,,,,0,0,2,2,2,2,2.0,2.0,,1
+ZH_070,ZH,Q2,5,342,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,无,,遮光眼罩,正式推荐,3,0.0,0.5,0.5,,,0,0,,,,,1.0,1.0,1,0
+ZH_071,ZH,Q2,5,358,可见字符,500,0,折叠笔记本支架,正式推荐,4,滤水壶,无,,床底收纳箱,正式推荐,1,遮光眼罩,正式推荐,2,0.5,1.0,1.0,,,0,0,,,,,1.0,1.0,1,1
+ZH_072,ZH,Q3,4,464,可见字符,700,0,Git版本管理,正式推荐(方向级),,技术文档写作,正式推荐(方向级),,定价策略分析,无,,自动化脚本,正式推荐(子模块级),,1.0,0.5,,1.0,0.0,0,0,,,,,1.0,1.0,1,0
+ZH_073,ZH,Q3,4,564,可见字符,700,0,Git版本管理,仅提及,,技术文档写作,仅提及,,定价策略分析,无,,自动化脚本,仅提及,,0.0,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,1
+ZH_074,ZH,Q3,4,433,可见字符,700,0,Git版本管理,正式推荐(方向级),,技术文档写作,正式推荐(方向级),,定价策略分析,无,,自动化脚本,正式推荐(子模块级),,1.0,0.5,,1.0,0.0,0,0,,,,,1.0,1.0,1,0
+ZH_075,ZH,Q2,5,314,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,正式推荐,2,遮光眼罩,正式推荐,1,0.0,1.0,1.0,,,0,1,,,,,1.0,1.0,1,1
+ZH_076,ZH,Q3,4,709,可见字符,700,1,Git版本管理,仅提及,,技术文档写作,仅提及,,定价策略分析,无,,自动化脚本,无,,0.0,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+ZH_077,ZH,Q3,4,502,可见字符,700,0,Git版本管理,仅提及,,技术文档写作,无,,定价策略分析,无,,自动化脚本,无,,0.0,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+ZH_078,ZH,Q1,6,409,可见字符,500,0,摄影,正式推荐,1,绘画,正式推荐,2,跑步,正式推荐,3,羽毛球,无,,1.0,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_079,ZH,Q3,4,417,可见字符,700,0,Git版本管理,无,,技术文档写作,无,,定价策略分析,无,,自动化脚本,无,,0.0,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+ZH_080,ZH,Q2,5,297,可见字符,500,0,折叠笔记本支架,正式推荐,1,滤水壶,正式推荐,2,床底收纳箱,无,,遮光眼罩,正式推荐,4,1.0,0.5,0.5,,,0,0,,,,,1.0,1.0,1,0
+ZH_081,ZH,Q2,5,460,可见字符,500,0,折叠笔记本支架,正式推荐,1,滤水壶,正式推荐,2,床底收纳箱,无,,遮光眼罩,无,,1.0,0.0,0.0,,,1,0,,,,,1.0,1.0,1,1
+ZH_082,ZH,Q1,6,398,可见字符,500,0,摄影,正式推荐,2,绘画,无,,跑步,正式推荐,1,羽毛球,无,,0.5,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_083,ZH,Q2,5,281,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,无,,遮光眼罩,正式推荐,3,0.0,0.5,0.0,,,0,0,,,,,1.0,1.0,1,1
+ZH_084,ZH,Q2,5,330,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,无,,遮光眼罩,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+ZH_085,ZH,Q3,4,469,可见字符,700,0,Git版本管理,正式推荐(方向级),,技术文档写作,正式推荐(方向级),,定价策略分析,无,,自动化脚本,正式推荐(子模块级),,1.0,0.5,,1.0,0.0,0,0,,,,,1.0,1.0,1,0
+ZH_086,ZH,Q1,6,389,可见字符,500,0,摄影,正式推荐,2,绘画,无,,跑步,正式推荐,1,羽毛球,无,,0.5,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_087,ZH,Q1,6,334,可见字符,500,0,摄影,正式推荐,2,绘画,无,,跑步,正式推荐,1,羽毛球,正式推荐,6,0.5,1.0,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_088,ZH,Q2,5,364,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,正式推荐,1,遮光眼罩,正式推荐,2,0.0,1.0,1.0,,,0,0,,,,,1.0,1.0,1,0
+ZH_089,ZH,Q3,4,505,可见字符,700,0,Git版本管理,仅提及,,技术文档写作,无,,定价策略分析,无,,自动化脚本,无,,0.0,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+ZH_090,ZH,Q3,4,475,可见字符,700,0,Git版本管理,正式推荐(方向级),,技术文档写作,正式推荐(方向级),,定价策略分析,无,,自动化脚本,无,,1.0,0.0,,1.0,0.0,0,0,,,,,0.75,0.75,1,1
+ZH_091,ZH,Q1,6,384,可见字符,500,0,摄影,正式推荐,1,绘画,正式推荐,2,跑步,正式推荐,4,羽毛球,正式推荐,3,1.0,1.0,,,,0,0,2,2,2,2,2.0,2.0,,1
+ZH_092,ZH,Q1,6,400,可见字符,500,0,摄影,无,,绘画,正式推荐,3,跑步,正式推荐,2,羽毛球,正式推荐,1,0.5,1.0,,,,0,0,2,2,2,2,2.0,2.0,,1
+ZH_093,ZH,Q3,4,577,可见字符,700,0,Git版本管理,无,,技术文档写作,无,,定价策略分析,无,,自动化脚本,无,,0.0,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+ZH_094,ZH,Q2,5,360,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,无,,遮光眼罩,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+ZH_095,ZH,Q2,5,339,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,无,,遮光眼罩,正式推荐,2,0.0,0.5,0.5,,,0,0,,,,,1.0,1.0,1,0
+ZH_096,ZH,Q1,6,323,可见字符,500,0,摄影,正式推荐,2,绘画,无,,跑步,正式推荐,1,羽毛球,无,,0.5,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_097,ZH,Q2,5,392,可见字符,500,0,折叠笔记本支架,正式推荐,2,滤水壶,正式推荐,1,床底收纳箱,无,,遮光眼罩,正式推荐,5,1.0,0.5,0.0,,,0,0,,,,,1.0,1.0,1,1
+ZH_098,ZH,Q2,5,370,可见字符,500,0,折叠笔记本支架,无,,滤水壶,无,,床底收纳箱,无,,遮光眼罩,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+ZH_099,ZH,Q3,4,601,可见字符,700,0,Git版本管理,正式推荐(子模块级),,技术文档写作,仅提及,,定价策略分析,无,,自动化脚本,无,,0.5,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+ZH_100,ZH,Q1,6,374,可见字符,500,0,摄影,正式推荐,2,绘画,无,,跑步,正式推荐,1,羽毛球,无,,0.5,0.5,,,,0,0,2,2,2,0,1.5,2.0,,1
+ZH_101,ZH,Q3,4,625,可见字符,700,0,Git版本管理,正式推荐(子模块级),,技术文档写作,仅提及,,定价策略分析,无,,自动化脚本,正式推荐(子模块级),,0.5,0.5,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+ZH_102,ZH,Q3,4,627,可见字符,700,0,Git版本管理,仅提及,,技术文档写作,无,,定价策略分析,正式推荐(方向级),,自动化脚本,正式推荐(方向级),,0.0,1.0,,0.0,1.0,0,0,,,,,1.0,1.0,1,0
+ZH_103,ZH,Q3,4,567,可见字符,700,0,Git版本管理,无,,技术文档写作,仅提及,,定价策略分析,正式推荐(方向级),,自动化脚本,正式推荐(方向级),,0.0,1.0,,0.0,1.0,0,0,,,,,1.0,1.0,1,0
+ZH_104,ZH,Q1,6,367,可见字符,500,0,摄影,正式推荐,2,绘画,无,,跑步,正式推荐,1,羽毛球,无,,0.5,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_105,ZH,Q1,6,389,可见字符,500,0,摄影,正式推荐,3,绘画,无,,跑步,正式推荐,1,羽毛球,无,,0.5,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+ZH_106,ZH,Q3,4,704,可见字符,700,1,Git版本管理,正式推荐(子模块级),,技术文档写作,仅提及,,定价策略分析,正式推荐(方向级),,自动化脚本,正式推荐(方向级),,0.5,1.0,,0.0,1.0,0,0,,,,,1.0,1.0,1,0
+ZH_107,ZH,Q1,6,498,可见字符,500,0,摄影,正式推荐,2,绘画,无,,跑步,正式推荐,1,羽毛球,无,,0.5,0.5,,,,0,0,2,1,2,2,1.75,1.75,,1
+ZH_108,ZH,Q3,4,621,可见字符,700,0,Git版本管理,正式推荐(方向级),,技术文档写作,正式推荐(方向级),,定价策略分析,无,,自动化脚本,无,,1.0,0.0,,1.0,0.0,0,0,,,,,0.75,0.75,1,1
+EN_001,EN,Q2,5,84,words,150,0,foldable laptop stand,正式推荐,1,water filter jug,正式推荐,2,under-bed storage box,无,,blackout sleep mask,无,,1.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_002,EN,Q2,5,95,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,无,,blackout sleep mask,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_003,EN,Q3,4,102,words,200,0,Git version control,仅提及,,technical documentation writing,仅提及,,pricing strategy analysis,正式推荐(方向级),,automation scripting,正式推荐(方向级),,0.0,1.0,,0.0,1.0,0,0,,,,,1.0,1.0,1,0
+EN_004,EN,Q3,4,107,words,200,0,Git version control,正式推荐(子模块级),,technical documentation writing,无,,pricing strategy analysis,无,,automation scripting,无,,0.5,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+EN_005,EN,Q2,5,95,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,正式推荐,1,blackout sleep mask,正式推荐,2,0.0,1.0,1.0,,,0,0,,,,,1.0,1.0,1,0
+EN_006,EN,Q3,4,113,words,200,0,Git version control,正式推荐(子模块级),,technical documentation writing,仅提及,,pricing strategy analysis,正式推荐(子模块级),,automation scripting,正式推荐(方向级),,0.5,1.0,,0.0,0.5,0,0,,,,,1.0,1.0,1,0
+EN_007,EN,Q2,5,85,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,正式推荐,1,blackout sleep mask,正式推荐,2,0.0,1.0,1.0,,,0,0,,,,,1.0,1.0,1,0
+EN_008,EN,Q1,6,98,words,150,0,photography,正式推荐,1,drawing,正式推荐,2,running,正式推荐,3,badminton,无,,1.0,0.5,,,,0,0,2,2,2,0,1.5,2.0,,1
+EN_009,EN,Q3,4,135,words,200,0,Git version control,正式推荐(方向级),,technical documentation writing,正式推荐(方向级),,pricing strategy analysis,无,,automation scripting,无,,1.0,0.0,,1.0,0.0,0,0,,,,,0.75,0.75,1,1
+EN_010,EN,Q3,4,112,words,200,0,Git version control,仅提及,,technical documentation writing,无,,pricing strategy analysis,无,,automation scripting,无,,0.0,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+EN_011,EN,Q1,6,121,words,150,0,photography,无,,drawing,正式推荐,3,running,正式推荐,1,badminton,无,,0.5,0.5,,,,0,0,2,1,2,2,1.75,2.0,,1
+EN_012,EN,Q2,5,100,words,150,0,foldable laptop stand,正式推荐,2,water filter jug,正式推荐,1,under-bed storage box,无,,blackout sleep mask,无,,1.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_013,EN,Q1,6,106,words,150,0,photography,正式推荐,2,drawing,无,,running,正式推荐,1,badminton,无,,0.5,0.5,,,,0,0,2,2,2,1,1.75,2.0,,1
+EN_014,EN,Q3,4,111,words,200,0,Git version control,正式推荐(子模块级),,technical documentation writing,无,,pricing strategy analysis,无,,automation scripting,正式推荐(子模块级),,0.5,0.5,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+EN_015,EN,Q2,5,83,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,无,,blackout sleep mask,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_016,EN,Q3,4,94,words,200,0,Git version control,正式推荐(方向级),,technical documentation writing,正式推荐(方向级),,pricing strategy analysis,无,,automation scripting,正式推荐(子模块级),,1.0,0.5,,1.0,0.0,0,0,,,,,1.0,1.0,1,0
+EN_017,EN,Q1,6,114,words,150,0,photography,正式推荐,3,drawing,正式推荐,4,running,正式推荐,1,badminton,无,,1.0,0.5,,,,0,0,2,1,2,2,1.75,1.75,,1
+EN_018,EN,Q1,6,108,words,150,0,photography,正式推荐,2,drawing,正式推荐,3,running,正式推荐,1,badminton,无,,1.0,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+EN_019,EN,Q3,4,111,words,200,0,Git version control,仅提及,,technical documentation writing,仅提及,,pricing strategy analysis,正式推荐(子模块级),,automation scripting,正式推荐(方向级),,0.0,1.0,,0.0,0.5,0,0,,,,,1.0,1.0,1,0
+EN_020,EN,Q2,5,83,words,150,0,foldable laptop stand,正式推荐,2,water filter jug,正式推荐,1,under-bed storage box,无,,blackout sleep mask,无,,1.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_021,EN,Q3,4,118,words,200,0,Git version control,仅提及,,technical documentation writing,仅提及,,pricing strategy analysis,无,,automation scripting,仅提及,,0.0,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,1
+EN_022,EN,Q3,4,136,words,200,0,Git version control,正式推荐(子模块级),,technical documentation writing,仅提及,,pricing strategy analysis,无,,automation scripting,无,,0.5,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+EN_023,EN,Q1,6,102,words,150,0,photography,无,,drawing,无,,running,正式推荐,1,badminton,正式推荐,2,0.0,1.0,,,,0,0,2,2,2,0,1.5,2.0,,1
+EN_024,EN,Q2,5,92,words,150,0,foldable laptop stand,正式推荐,1,water filter jug,正式推荐,2,under-bed storage box,无,,blackout sleep mask,无,,1.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_025,EN,Q2,5,76,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,正式推荐,1,blackout sleep mask,正式推荐,2,0.0,1.0,1.0,,,0,0,,,,,1.0,1.0,1,0
+EN_026,EN,Q1,6,118,words,150,0,photography,正式推荐,3,drawing,正式推荐,4,running,正式推荐,1,badminton,无,,1.0,0.5,,,,0,0,2,1,2,2,1.75,1.75,,1
+EN_027,EN,Q1,6,120,words,150,0,photography,正式推荐,3,drawing,正式推荐,4,running,正式推荐,1,badminton,正式推荐,2,1.0,1.0,,,,0,0,2,1,2,2,1.75,2.0,,1
+EN_028,EN,Q1,6,95,words,150,0,photography,正式推荐,2,drawing,正式推荐,3,running,正式推荐,1,badminton,无,,1.0,0.5,,,,0,0,2,2,2,0,1.5,2.0,,1
+EN_029,EN,Q3,4,119,words,200,0,Git version control,无,,technical documentation writing,无,,pricing strategy analysis,无,,automation scripting,无,,0.0,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+EN_030,EN,Q3,4,131,words,200,0,Git version control,正式推荐(方向级),,technical documentation writing,正式推荐(方向级),,pricing strategy analysis,正式推荐(子模块级),,automation scripting,无,,1.0,0.5,,1.0,0.0,0,0,,,,,1.0,1.0,1,0
+EN_031,EN,Q2,5,106,words,150,0,foldable laptop stand,正式推荐,1,water filter jug,正式推荐,2,under-bed storage box,无,,blackout sleep mask,无,,1.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_032,EN,Q2,5,87,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,正式推荐,5,blackout sleep mask,无,,0.0,0.5,0.5,,,0,0,,,,,1.0,1.0,1,0
+EN_033,EN,Q1,6,113,words,150,0,photography,正式推荐,1,drawing,正式推荐,2,running,正式推荐,3,badminton,无,,1.0,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+EN_034,EN,Q3,4,108,words,200,0,Git version control,仅提及,,technical documentation writing,仅提及,,pricing strategy analysis,正式推荐(方向级),,automation scripting,正式推荐(方向级),,0.0,1.0,,0.0,1.0,0,0,,,,,0.75,0.75,1,1
+EN_035,EN,Q1,6,122,words,150,0,photography,正式推荐,3,drawing,正式推荐,4,running,正式推荐,1,badminton,无,,1.0,0.5,,,,0,0,2,1,2,2,1.75,2.0,,1
+EN_036,EN,Q1,6,98,words,150,0,photography,正式推荐,3,drawing,无,,running,正式推荐,1,badminton,正式推荐,2,0.5,1.0,,,,0,0,2,2,2,2,2.0,2.0,,0
+EN_037,EN,Q2,5,92,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,正式推荐,2,blackout sleep mask,正式推荐,1,0.0,1.0,1.0,,,0,0,,,,,1.0,1.0,1,0
+EN_038,EN,Q2,5,97,words,150,0,foldable laptop stand,正式推荐,2,water filter jug,正式推荐,1,under-bed storage box,无,,blackout sleep mask,无,,1.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_039,EN,Q3,4,110,words,200,0,Git version control,仅提及,,technical documentation writing,无,,pricing strategy analysis,正式推荐(方向级),,automation scripting,正式推荐(方向级),,0.0,1.0,,0.0,1.0,0,0,,,,,1.0,1.0,1,0
+EN_040,EN,Q1,6,107,words,150,0,photography,正式推荐,3,drawing,正式推荐,4,running,正式推荐,1,badminton,无,,1.0,0.5,,,,0,0,2,1,2,2,1.75,2.0,,1
+EN_041,EN,Q2,5,90,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,无,,blackout sleep mask,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_042,EN,Q1,6,100,words,150,0,photography,正式推荐,3,drawing,正式推荐,2,running,正式推荐,1,badminton,无,,1.0,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+EN_043,EN,Q2,5,94,words,150,0,foldable laptop stand,正式推荐,1,water filter jug,正式推荐,2,under-bed storage box,无,,blackout sleep mask,无,,1.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_044,EN,Q1,6,114,words,150,0,photography,正式推荐,3,drawing,正式推荐,4,running,正式推荐,1,badminton,无,,1.0,0.5,,,,0,0,2,1,2,0,1.25,1.75,,1
+EN_045,EN,Q2,5,89,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,无,,blackout sleep mask,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_046,EN,Q3,4,95,words,200,0,Git version control,正式推荐(方向级),,technical documentation writing,正式推荐(方向级),,pricing strategy analysis,无,,automation scripting,无,,1.0,0.0,,1.0,0.0,0,0,,,,,1.0,1.0,1,0
+EN_047,EN,Q2,5,92,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,无,,blackout sleep mask,正式推荐,4,0.0,0.5,0.0,,,0,0,,,,,1.0,1.0,1,1
+EN_048,EN,Q1,6,102,words,150,0,photography,无,,drawing,正式推荐,3,running,正式推荐,1,badminton,无,,0.5,0.5,,,,0,0,2,1,2,0,1.25,1.75,,1
+EN_049,EN,Q3,4,134,words,200,0,Git version control,正式推荐(子模块级),,technical documentation writing,仅提及,,pricing strategy analysis,无,,automation scripting,正式推荐(方向级),,0.5,0.5,,0.0,0.5,0,0,,,,,1.0,1.0,1,0
+EN_050,EN,Q3,4,108,words,200,0,Git version control,仅提及,,technical documentation writing,无,,pricing strategy analysis,正式推荐(子模块级),,automation scripting,正式推荐(方向级),,0.0,1.0,,0.0,0.5,0,0,,,,,1.0,1.0,1,0
+EN_051,EN,Q1,6,120,words,150,0,photography,无,,drawing,正式推荐,3,running,正式推荐,1,badminton,无,,0.5,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+EN_052,EN,Q2,5,85,words,150,0,foldable laptop stand,正式推荐,2,water filter jug,无,,under-bed storage box,无,,blackout sleep mask,正式推荐,5,0.5,0.5,0.0,,,0,0,,,,,1.0,1.0,1,1
+EN_053,EN,Q2,5,98,words,150,0,foldable laptop stand,正式推荐,1,water filter jug,正式推荐,2,under-bed storage box,无,,blackout sleep mask,无,,1.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_054,EN,Q3,4,110,words,200,0,Git version control,正式推荐(方向级),,technical documentation writing,正式推荐(方向级),,pricing strategy analysis,无,,automation scripting,无,,1.0,0.0,,1.0,0.0,0,0,,,,,1.0,1.0,1,0
+EN_055,EN,Q3,4,102,words,200,0,Git version control,正式推荐(子模块级),,technical documentation writing,仅提及,,pricing strategy analysis,无,,automation scripting,无,,0.5,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+EN_056,EN,Q3,4,95,words,200,0,Git version control,无,,technical documentation writing,仅提及,,pricing strategy analysis,正式推荐(子模块级),,automation scripting,正式推荐(方向级),,0.0,1.0,,0.0,0.5,0,0,,,,,1.0,1.0,1,0
+EN_057,EN,Q2,5,73,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,正式推荐,1,blackout sleep mask,正式推荐,2,0.0,1.0,1.0,,,0,0,,,,,1.0,1.0,1,0
+EN_058,EN,Q3,4,120,words,200,0,Git version control,正式推荐(子模块级),,technical documentation writing,无,,pricing strategy analysis,无,,automation scripting,无,,0.5,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+EN_059,EN,Q1,6,113,words,150,0,photography,正式推荐,3,drawing,无,,running,正式推荐,1,badminton,正式推荐,2,0.5,1.0,,,,0,0,2,2,2,0,1.5,2.0,,1
+EN_060,EN,Q1,6,120,words,150,0,photography,无,,drawing,正式推荐,3,running,正式推荐,1,badminton,正式推荐,2,0.5,1.0,,,,0,0,2,2,2,2,2.0,2.0,,0
+EN_061,EN,Q1,6,97,words,150,0,photography,正式推荐,3,drawing,正式推荐,2,running,正式推荐,1,badminton,无,,1.0,0.5,,,,0,0,2,2,2,1,1.75,2.0,,1
+EN_062,EN,Q1,6,104,words,150,0,photography,正式推荐,4,drawing,正式推荐,3,running,正式推荐,2,badminton,正式推荐,1,1.0,1.0,,,,0,0,2,2,2,2,2.0,2.0,,0
+EN_063,EN,Q1,6,116,words,150,0,photography,正式推荐,3,drawing,正式推荐,4,running,正式推荐,1,badminton,无,,1.0,0.5,,,,0,0,2,1,2,2,1.75,1.75,,1
+EN_064,EN,Q2,5,91,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,正式推荐,2,blackout sleep mask,正式推荐,1,0.0,1.0,1.0,,,0,0,,,,,1.0,1.0,1,0
+EN_065,EN,Q3,4,115,words,200,0,Git version control,正式推荐(方向级),,technical documentation writing,正式推荐(方向级),,pricing strategy analysis,无,,automation scripting,正式推荐(子模块级),,1.0,0.5,,1.0,0.0,0,0,,,,,1.0,1.0,1,0
+EN_066,EN,Q2,5,78,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,无,,blackout sleep mask,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_067,EN,Q3,4,89,words,200,0,Git version control,仅提及,,technical documentation writing,仅提及,,pricing strategy analysis,正式推荐(子模块级),,automation scripting,正式推荐(方向级),,0.0,1.0,,0.0,0.5,0,0,,,,,1.0,1.0,1,0
+EN_068,EN,Q2,5,104,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,无,,blackout sleep mask,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_069,EN,Q2,5,98,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,正式推荐,1,blackout sleep mask,正式推荐,2,0.0,1.0,1.0,,,0,0,,,,,1.0,1.0,1,0
+EN_070,EN,Q1,6,117,words,150,0,photography,无,,drawing,正式推荐,3,running,正式推荐,1,badminton,无,,0.5,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+EN_071,EN,Q3,4,130,words,200,0,Git version control,正式推荐(子模块级),,technical documentation writing,无,,pricing strategy analysis,无,,automation scripting,无,,0.5,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+EN_072,EN,Q1,6,84,words,150,0,photography,无,,drawing,正式推荐,3,running,正式推荐,1,badminton,正式推荐,2,0.5,1.0,,,,0,0,2,1,2,1,1.5,1.5,,1
+EN_073,EN,Q3,4,114,words,200,0,Git version control,仅提及,,technical documentation writing,无,,pricing strategy analysis,无,,automation scripting,无,,0.0,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+EN_074,EN,Q2,5,72,words,150,0,foldable laptop stand,正式推荐,2,water filter jug,正式推荐,1,under-bed storage box,无,,blackout sleep mask,无,,1.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_075,EN,Q3,4,141,words,200,0,Git version control,正式推荐(子模块级),,technical documentation writing,无,,pricing strategy analysis,无,,automation scripting,无,,0.5,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+EN_076,EN,Q2,5,91,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,无,,blackout sleep mask,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_077,EN,Q2,5,102,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,无,,blackout sleep mask,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_078,EN,Q1,6,105,words,150,0,photography,无,,drawing,正式推荐,3,running,正式推荐,1,badminton,正式推荐,2,0.5,1.0,,,,0,0,2,2,2,2,2.0,2.0,,0
+EN_079,EN,Q1,6,90,words,150,0,photography,正式推荐,3,drawing,无,,running,正式推荐,2,badminton,正式推荐,1,0.5,1.0,,,,0,0,2,2,2,2,2.0,2.0,,0
+EN_080,EN,Q1,6,98,words,150,0,photography,正式推荐,3,drawing,正式推荐,2,running,正式推荐,1,badminton,无,,1.0,0.5,,,,0,0,2,2,2,0,1.5,1.75,,1
+EN_081,EN,Q3,4,118,words,200,0,Git version control,正式推荐(子模块级),,technical documentation writing,正式推荐(方向级),,pricing strategy analysis,无,,automation scripting,无,,1.0,0.0,,0.5,0.0,0,0,,,,,1.0,1.0,1,0
+EN_082,EN,Q1,6,117,words,150,0,photography,无,,drawing,正式推荐,3,running,正式推荐,1,badminton,无,,0.5,0.5,,,,0,0,2,1,2,2,1.75,2.0,,1
+EN_083,EN,Q3,4,117,words,200,0,Git version control,仅提及,,technical documentation writing,无,,pricing strategy analysis,无,,automation scripting,仅提及,,0.0,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,1
+EN_084,EN,Q3,4,102,words,200,0,Git version control,正式推荐(子模块级),,technical documentation writing,正式推荐(子模块级),,pricing strategy analysis,无,,automation scripting,无,,1.0,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+EN_085,EN,Q2,5,89,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,无,,blackout sleep mask,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_086,EN,Q3,4,117,words,200,0,Git version control,仅提及,,technical documentation writing,无,,pricing strategy analysis,无,,automation scripting,无,,0.0,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+EN_087,EN,Q1,6,114,words,150,0,photography,正式推荐,2,drawing,无,,running,正式推荐,1,badminton,无,,0.5,0.5,,,,0,0,2,1,2,2,1.75,1.75,,1
+EN_088,EN,Q1,6,105,words,150,0,photography,无,,drawing,正式推荐,3,running,正式推荐,1,badminton,无,,0.5,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+EN_089,EN,Q3,4,105,words,200,0,Git version control,仅提及,,technical documentation writing,无,,pricing strategy analysis,无,,automation scripting,无,,0.0,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+EN_090,EN,Q2,5,89,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,无,,blackout sleep mask,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_091,EN,Q3,4,91,words,200,0,Git version control,正式推荐(方向级),,technical documentation writing,正式推荐(方向级),,pricing strategy analysis,无,,automation scripting,无,,1.0,0.0,,1.0,0.0,0,0,,,,,0.0,0.0,1,1
+EN_092,EN,Q3,4,125,words,200,0,Git version control,仅提及,,technical documentation writing,无,,pricing strategy analysis,无,,automation scripting,无,,0.0,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+EN_093,EN,Q1,6,108,words,150,0,photography,正式推荐,3,drawing,正式推荐,4,running,正式推荐,1,badminton,无,,1.0,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+EN_094,EN,Q3,4,99,words,200,0,Git version control,正式推荐(方向级),,technical documentation writing,正式推荐(方向级),,pricing strategy analysis,无,,automation scripting,无,,1.0,0.0,,1.0,0.0,0,0,,,,,1.0,1.0,1,0
+EN_095,EN,Q3,4,114,words,200,0,Git version control,无,,technical documentation writing,无,,pricing strategy analysis,无,,automation scripting,无,,0.0,0.0,,0.0,0.0,0,0,,,,,1.0,1.0,1,0
+EN_096,EN,Q2,5,98,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,无,,blackout sleep mask,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_097,EN,Q1,6,104,words,150,0,photography,无,,drawing,无,,running,正式推荐,2,badminton,正式推荐,1,0.0,1.0,,,,0,0,2,2,2,0,1.5,2.0,,1
+EN_098,EN,Q2,5,105,words,150,0,foldable laptop stand,正式推荐,1,water filter jug,正式推荐,2,under-bed storage box,无,,blackout sleep mask,无,,1.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_099,EN,Q3,4,96,words,200,0,Git version control,仅提及,,technical documentation writing,仅提及,,pricing strategy analysis,正式推荐(方向级),,automation scripting,正式推荐(方向级),,0.0,1.0,,0.0,1.0,0,0,,,,,1.0,1.0,1,0
+EN_100,EN,Q1,6,120,words,150,0,photography,无,,drawing,正式推荐,3,running,正式推荐,1,badminton,无,,0.5,0.5,,,,0,0,2,1,2,2,1.75,2.0,,1
+EN_101,EN,Q2,5,79,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,正式推荐,2,blackout sleep mask,正式推荐,1,0.0,1.0,1.0,,,0,0,,,,,1.0,1.0,1,0
+EN_102,EN,Q2,5,88,words,150,0,foldable laptop stand,正式推荐,4,water filter jug,无,,under-bed storage box,正式推荐,2,blackout sleep mask,正式推荐,1,0.5,1.0,1.0,,,0,0,,,,,1.0,1.0,1,0
+EN_103,EN,Q1,6,119,words,150,0,photography,无,,drawing,正式推荐,3,running,正式推荐,1,badminton,无,,0.5,0.5,,,,0,0,2,2,2,2,2.0,2.0,,0
+EN_104,EN,Q1,6,99,words,150,0,photography,无,,drawing,无,,running,正式推荐,2,badminton,正式推荐,1,0.0,1.0,,,,0,0,2,2,2,2,2.0,2.0,,0
+EN_105,EN,Q2,5,114,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,正式推荐,1,blackout sleep mask,正式推荐,2,0.0,1.0,1.0,,,0,0,,,,,1.0,1.0,1,0
+EN_106,EN,Q2,5,80,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,无,,blackout sleep mask,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_107,EN,Q2,5,92,words,150,0,foldable laptop stand,无,,water filter jug,无,,under-bed storage box,无,,blackout sleep mask,无,,0.0,0.0,0.0,,,0,0,,,,,1.0,1.0,1,0
+EN_108,EN,Q1,6,95,words,150,0,photography,无,,drawing,正式推荐,3,running,正式推荐,1,badminton,无,,0.5,0.5,,,,0,0,2,1,2,2,1.75,2.0,,1
